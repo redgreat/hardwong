@@ -1,0 +1,17 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "fb0d9bd9-55b3-4cde-823e-bff44e2d6b67")
+	(paper "A3")
+	(lib_symbols)
+	(text "X20P + ICM-42688-P tracker - 骨架,请在 KiCad 中从 u-blox/TDK 官方符号库添加元件并按 docs/netlist.md 连线"
+		(exclude_from_sim no)
+		(at 30 30 0)
+		(effects (font (size 2 2)) (justify left))
+		(uuid "f6f17141-65eb-4eaa-be37-a041b0ec1e50")
+	)
+	(sheet_instances
+		(path "/" (page "1"))
+	)
+)
