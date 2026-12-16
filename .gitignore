@@ -1,0 +1,8 @@
+.cursor/
+.workbuddy/
+node_modules/
+
+# KiCad local history / backups (nested empty git; never commit)
+**/.history/
+**/fp-info-cache
+**/*-backups/

@@ -1,0 +1,17 @@
+{
+  "collisions": [
+    {
+      "type": "via-track",
+      "mine": "via@2302,1152",
+      "net": "+3V3",
+      "other": "MISO L1 (2291,1128)-(2291,1202) d=11.0"
+    },
+    {
+      "type": "via-track",
+      "mine": "via@2302,1152",
+      "net": "+3V3",
+      "other": "PMID L2 (2323,1065)-(2323,1306) d=21.0"
+    }
+  ],
+  "n": 2
+}

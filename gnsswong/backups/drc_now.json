@@ -1,0 +1,309 @@
+{
+  "n": 22,
+  "out": [
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2343,
+        "y": 1230
+      },
+      "o1": "Track",
+      "o2": "Track",
+      "o1id": "274e42afcaaa1bc7",
+      "o2id": "01cb346e6ef05d96",
+      "layers": [
+        2
+      ],
+      "min": 0
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2364.4,
+        "y": 1212.8
+      },
+      "o1": "Track",
+      "o2": "Via",
+      "o1id": "6933e230851cbe14",
+      "o2id": "e98ba6df9f9b1a1e",
+      "layers": [
+        1
+      ],
+      "min": 0.15445033833045285
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2364.3,
+        "y": 1215
+      },
+      "o1": "Track",
+      "o2": "Via",
+      "o1id": "1dfef27b46d24c0e",
+      "o2id": "e98ba6df9f9b1a1e",
+      "layers": [
+        1
+      ],
+      "min": 0.1355500000000177
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2361.8,
+        "y": 1227.7
+      },
+      "o1": "Track",
+      "o2": "Via",
+      "o1id": "274e42afcaaa1bc7",
+      "o2id": "e98ba6df9f9b1a1e",
+      "layers": [
+        2
+      ],
+      "min": 0.5362767982569867
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2364.3,
+        "y": 1215
+      },
+      "o1": "Track",
+      "o2": "Via",
+      "o1id": "e6b0df53c0255adb",
+      "o2id": "e98ba6df9f9b1a1e",
+      "layers": [
+        2
+      ],
+      "min": 0
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2367.3,
+        "y": 1215
+      },
+      "o1": "Track",
+      "o2": "Hole",
+      "o1id": "e6b0df53c0255adb",
+      "o2id": "e98ba6df9f9b1a1e",
+      "layers": [
+        2,
+        12
+      ],
+      "min": 0
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2350.8,
+        "y": 1288
+      },
+      "o1": "Track",
+      "o2": "Via",
+      "o1id": "5ef281195a8fecd7",
+      "o2id": "8edaa1b8013a34ef",
+      "layers": [
+        2
+      ],
+      "min": 0.46444999999999936
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 905,
+        "y": 326.9
+      },
+      "o1": "SMD Pad",
+      "o2": "Via",
+      "o1id": "469086f8a6750058e17",
+      "o2id": "768b8e39ab9a6f79",
+      "layers": [
+        2
+      ],
+      "min": 0
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 905,
+        "y": 329.4
+      },
+      "o1": "SMD Pad",
+      "o2": "Hole",
+      "o1id": "469086f8a6750058e17",
+      "o2id": "768b8e39ab9a6f79",
+      "layers": [
+        2,
+        12
+      ],
+      "min": 0.5114999999999981
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 2367.3,
+        "y": 1215
+      },
+      "o1": "SMD Pad",
+      "o2": "Via",
+      "o1id": "4a32f069063f4aefe20",
+      "o2id": "e98ba6df9f9b1a1e",
+      "layers": [
+        1
+      ],
+      "min": 0.14645000000001573
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 1094.5,
+        "y": 490
+      },
+      "o1": "SMD Pad",
+      "o2": "Via",
+      "o1id": "70bd5087603a2617e209",
+      "o2id": "31b327ab141ab0a7",
+      "layers": [
+        1
+      ],
+      "min": 0.498950000000022
+    },
+    {
+      "et": "Safe Spacing",
+      "pos": {
+        "x": 451.3,
+        "y": 525.3
+      },
+      "o1": "Track",
+      "o2": "Slot Region",
+      "o1id": "35b2a8190773cebd",
+      "o2id": "a80868ac8fc733cee27",
+      "layers": [
+        1,
+        12
+      ],
+      "min": 0
+    },
+    {
+      "et": "Other Spacing",
+      "pos": {
+        "x": 367.3,
+        "y": 495.8
+      },
+      "o1": "Hole",
+      "o2": "Hole",
+      "o1id": "7a076993f263094b",
+      "o2id": "355b9f11c080fad3",
+      "layers": [
+        12
+      ],
+      "min": 0
+    },
+    {
+      "et": "Track Error",
+      "pos": {
+        "x": 2285.5,
+        "y": 1059
+      },
+      "o1": "",
+      "o1id": "8dff40d7d9de0819",
+      "layers": [
+        2
+      ]
+    },
+    {
+      "et": "Track Error",
+      "pos": {
+        "x": 2315,
+        "y": 1065
+      },
+      "o1": "",
+      "o1id": "b9f630da0821354a",
+      "layers": [
+        2
+      ]
+    },
+    {
+      "et": "Track Error",
+      "pos": {
+        "x": 2335,
+        "y": 1179.5
+      },
+      "o1": "",
+      "o1id": "01cb346e6ef05d96",
+      "layers": [
+        2
+      ]
+    },
+    {
+      "et": "Differential Pair Error",
+      "pos": {
+        "x": 1188.3,
+        "y": 1044.8
+      },
+      "o1": "",
+      "o1id": "",
+      "layers": []
+    },
+    {
+      "et": "Via Size",
+      "pos": {
+        "x": 949,
+        "y": 578
+      },
+      "o1": "",
+      "o1id": "5b9484b860092405",
+      "layers": [
+        12
+      ]
+    },
+    {
+      "et": "Via Size",
+      "pos": {
+        "x": 2276,
+        "y": 1053
+      },
+      "o1": "",
+      "o1id": "e5a106b67bacca3e",
+      "layers": [
+        12
+      ]
+    },
+    {
+      "et": "Via Size",
+      "pos": {
+        "x": 2293,
+        "y": 1041
+      },
+      "o1": "",
+      "o1id": "ddc4d13715ce539d",
+      "layers": [
+        12
+      ]
+    },
+    {
+      "et": "Via Size",
+      "pos": {
+        "x": 2335,
+        "y": 1288
+      },
+      "o1": "",
+      "o1id": "8edaa1b8013a34ef",
+      "layers": [
+        12
+      ]
+    },
+    {
+      "et": "Via Size",
+      "pos": {
+        "x": 2482,
+        "y": 838
+      },
+      "o1": "",
+      "o1id": "75127fbfbcf96942",
+      "layers": [
+        12
+      ]
+    }
+  ]
+}

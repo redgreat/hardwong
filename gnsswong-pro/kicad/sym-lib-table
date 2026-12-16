@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Navigator") (type "KiCad") (uri "${KIPRJMOD}/Navigator.kicad_sym") (options "") (descr ""))
+(lib (name "Tracker") (type "KiCad") (uri "${KIPRJMOD}/Tracker.kicad_sym") (options "") (descr ""))
+	(lib (name "LCSC") (type "KiCad") (uri "${KIPRJMOD}/LCSC.kicad_sym") (options "") (descr "Parts imported from LCSC; source: JLCEDA/EasyEDA official library (https://lceda.cn/, https://easyeda.com)"))
+)
+

@@ -1,0 +1,10 @@
+const tab = await eda.dmt_EditorControl.openDocument('77cc17c5bb230893').catch(() => null);
+if (tab) await eda.dmt_EditorControl.waitForDocumentReady(tab);
+const uri = 'D:/wangcw/Documents/github/hardwong/low-cost-gps-tracker/backups/gnsswong-powerlayout-pcbonly.epcb2';
+const f = await eda.sys_FileSystem.readFileFromFileSystem(uri);
+if (!f) throw new Error('could not read backup file');
+const src = await f.text();
+if (!src.includes('"type":"DOCHEAD"') || !src.includes('77cc17c5bb230893')) throw new Error('backup source validation failed');
+const set = await eda.sys_FileManager.setDocumentSource(src);
+const save = await eda.pcb_Document.save().catch(e => ({ err: e.message }));
+return { uri, chars: src.length, set, save, lines: ((await eda.pcb_PrimitiveLine.getAll()) || []).length, vias: ((await eda.pcb_PrimitiveVia.getAll()) || []).length, comps: ((await eda.pcb_PrimitiveComponent.getAll()) || []).length, pads: ((await eda.pcb_PrimitivePad.getAll()) || []).length };

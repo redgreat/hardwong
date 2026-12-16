@@ -1,0 +1,489 @@
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                                                            Features:
+                                                                             � Frequency 1559-1606.6MHz
+                                                                             � Gain 1 / 1.8 / 1.4dBi
+                                                                             � Size 3.2 x 1.6 x 1.1 mm
+                                                                             � PCB Keep out 4 x 4.25 mm
+                                                                             � Polarization Linear
+                                                                             � Radiation pattern Omni
+
+                                                                            Applications:
+
+                                                                            � L1 GNSS Receivers
+                                                                            � Beidou, GPS, Galileo
+
+                                                                              Glonass
+                                                                            � IoT, M2M
+                                                                            � Asset tracking
+                                                                            � Portable satellite receivers
+
+All dimensions are in mm / inches
+
+Issue: 2019
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+
+For more information:                                                                                                                                                           1
+
+Pulse Worldwide Headquarters       Pulse/Larsen Antennas                    Europe Headquarters      Pulse (Suzhou) Wireless Products Co, Inc.
+
+15255 Innovation Drive #100 18110 SE 34th St Bldg 2 Suite 250 Pulse GmbH & Do, KG                    99 Huo Ju Road(#29 Bldg,4th Phase
+
+San Diego, CA 92128                Vancouver, WA 98683                      Zeppelinstrasse 15       Suzhou New District
+
+             USA                          USA                               Herrenberg, Germany      Jiangsu Province, Suzhou 215009 PR China
+
+Tel:1-858-674-8100                 Tel: 1-360--944-7551                     Tel: 49 7032 7806 0      Tel: 86 512 6807 9998
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+Antenna Type                              ELECTRICAL SPECIFICATIONS
+Frequency
+                                                                                           Chip antenna
+Nominal Impedance                                                                           1559-1563MHz
+Return Loss (Max)                                                                            1574.4-1576.4MHz
+Radiation Pattern                                                                            1598.6-1606.6MHz
+Gain(Min)                                                                                   50 
+Efficiency(Min)                                                                             -6 / -10 / -7 dB
+Polarization                                                                                Omni
+Power Withstanding                                                                          1 / 1.8 / 1.4dBi
+                                                                                            50 / 68 / 60 %
+                                                                                            Vertical
+                                                                                            2W
+
+                                          MECHANICAL SPECIFICATIONS
+
+Compact size                                                                                         3.2 x 1.6 x 1.1mm
+Weight                                                                                               0.033g
+Fixing system                                                                                        SMT
+MSL(MOISTURE SENSITIVITY LEVEL)                                                                      1
+
+                    ENVIRONMENTAL SPECIFICATIONS
+
+Operating Temperature                                                                                -40 ~ +85캜
+Storage Temperature                                                                                  -40 ~ +85캜
+RoHS Compliant                                                                                       Yes
+
+Issue: 2019                                                                                                                                                                     2
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                          MECHANICAL DRAWING
+
+                                          11                                                         22
+
+Issue: 2019                                                                                                                                                                     3
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                          W3011 GPS Antenna PWB Layout
+
+Ground cleared under antenna, clearance area 4.00 x 4.25 mm
+Matching and tuning component value and placement depend on
+application and surrounding mechanics / materials.
+
+Feed line should be designed to match 50  characteristic
+impedance, depending on PWB material and thickness.
+Recommended test board layout for electrical characteristic
+measurement, test board outline size 80 x 37 mm.
+
+Issue: 2019                                                                                                                                                                     4
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+PWB layout for W3011 GPS Antenna
+
+Note: All dimensions are in metric system.
+
+                                                                                                     Shunt 2.2 pF capacitor
+
+Issue: 2019                                                                                                                                                                     5
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+Ground clearance area for W3011 GPS Antenna
+
+Issue: 2019                                                                                                                                                                     6
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+PWB pad dimensions and antenna position for W3011 GPS Antenna
+
+Issue: 2019                                                                                                                                                                     7
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+Typical Ground via hole placement in PWB layout for W3011 GPS Antenna
+
+Solder resist opening and paste stencil recommendations for W3011 GPS
+Antenna
+
+Issue: 2019                                                                                                                                                                     8
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                                                            TEST SETUP
+
+All RF parameters tested on 80x37mm sized test board.
+Antenna position on side center of PCB long edge.
+
+                                                                                                     37mm
+
+                                                                            80mm
+
+Issue: 2019                                                                                                                                                                     9
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                                                            CHARTS
+
+Return Loss vs Frequency
+
+Issue: 2019                                                                                                      10
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                                                            CHARTS
+
+Gain vs Frequency
+
+Radiation Efficiency vs Frequency
+
+Issue: 2019                                                                                                      11
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                                                        Description: 1.575 GHz GNSS Ceramic
+
+                                                                                                                    Chip Antenna
+
+                                                                                                                    PART NUMBER: W3011
+
+                                                                                                                      CHARTS
+
+                                   330    XY Plane   30                              1559MHz                                                                          330       ZX Plane  30                        1559MHz
+                   300                                                                                                                                300
+             270                                 0                                   Avg(dBi) = -3.45                                           270                                    0                            Avg(dBi) = -3.53
+                   240                       5                                                                                                                                     5
+                                             0                                       Peak(dBi) = 0.83                                                                              0                                Peak(dBi) = 1.14
+                                            -5                                                                                                                                    -5
+                                           -10                                       Avg -3(deg) = 108.5                                                                         -10                                Avg -3(deg) = 83.5
+                                           -15                                                                                                                                   -15
+                                           -20                60                     1561MHz                                                                                     -20                      60        1561MHz
+                                           -25                                                                                                                                   -25
+                                           -30                                       Avg (dBi) = -3.38                                                                           -30                                Avg (dBi) = -3.43
+                                           -35                                                                                                                                   -35
+                                                                                     Peak (dBi) = 0.91                                                                                                              Peak (dBi) = 1.29
+
+Power (dBm)                                                                          Avg -3 (deg) = 108.5             Power (dBm)                                                                                  Avg -3 (deg) = 77.5
+
+                                                                               1563MHz                                                                                                                                     1563MHz
+
+                                                                   90 Avg (dBi) = -3.28                                                                                                                        90 Avg (dBi) = -3.37
+                                                                           Peak (dBi) = 1.02                                                                                                                           Peak (dBi) = 1.34
+
+                                                                         Avg -3 (deg) = 108.5                                                                                                                        Avg -3 (deg) = 77.5
+
+                                                              120                                          Beidou B1 240                                                                                  120
+
+                                    210                150                                                                                                        210                     150
+                                                     Theta Angle (90�)
+                                   330        180                                                                                                                     330       180       Phi Angle (0�)
+                   300                                                      1559MHz                                                                   300
+             270                          XY Plane                                   1561MHz               1563MHz                              270                                                       1559MHz   1561MHz               1563MHz
+
+                                                 0       30                          1574.4MHz                                                                                  ZX Plane       30                               1574.4MHz
+                                             5
+                                             0                                       Avg(dBi) = -2.52                                                                                  0                                        Avg(dBi) = -2.59
+                                            -5                                                                                                                                     5
+                                           -10                                       Peak(dBi) = 1.89                                                                              0                                            Peak(dBi) = 1.66
+                                           -15                                                                                                                                    -5
+                                           -20                                       Avg -3(deg) = 103.5                                                                         -10                                            Avg -3(deg) = 112.5
+                                           -25                                                                                                                                   -15
+                                           -30                    60                 1575.4MHz                                                                                   -20                           60               1575.4M
+                                           -35                                                                                                                                   -25
+                                                                                     Avg (dBi) = -2.49                                                                           -30                                            Avg (dBi) = -2.55
+                                                                                                                                                                                 -35
+                                                                                     Peak (dBi) = 1.91                                                                                                                          Peak (dBi) = 1.62
+
+Power (dBm)                                                                          Avg -3 (deg) = 103.5                          Power (dBm)                                                                      Avg -3 (deg) = 116.5
+
+                                                                                    1576.4MHz                                                                                                                                   1576.4MHz
+
+                                                                        90 Avg (dBi) = -2.48                                                                                                                        90 Avg (dBi) = -2.52
+                                                                                Peak (dBi) = 1.92                                                                                                                           Peak (dBi) = 1.58
+
+                                                                              Avg -3 (deg) = 103.5                                                                                                                        Avg -3 (deg) = 131.5
+
+                    240                                           120                                      GPS L1                                     240                                                      120
+                                     210                                                                                                                              210
+                                                180    150                           1575.4MHz             1576.4MHz                                                                 180         150                            1575.4MHz            1576.4MHz
+                                   330               Phi Angle (�)                                                                                                    330                      Phi Angle (�)
+                   300                    XY Plane                                                                                                    300                       ZX Plane
+             270                                                          1574.4MHz                                                             270                                                                  1574.4MHz
+                   240                           0                                                                                                                                     0
+                                             5                                              1598.5MHz                                                                              5           30                               1598.5MHz
+                                             0           30                                                                                                                        0
+                                            -5                                                                                                                                    -5                                            Avg(dBi) = -2.75
+                                           -10                                           Avg(dBi) = -2.62                                                                        -10
+                                           -15                                          Peak(dBi) = 1.72                                                                         -15                                            Peak(dBi) = 0.08
+                                           -20                                       Avg -3(deg) = 106.5                                                                         -20
+                                           -25                                                                                                                                   -25                                            Avg -3(deg) = 170.5
+                                           -30                                                                                                                                   -30
+                                           -35                    60                 1602.5MHz                                                                                   -35                           60               1602.5M
+
+                                                                                     Avg (dBi) = -2.64                                                                                                                          Avg (dBi) = -2.73
+
+                                                                                     Peak (dBi) = 1.55                                                                                                                          Peak (dBi) = 0.25
+
+Power (dBm)                                                                          Avg -3 (deg) = 111.5                          Power (dBm)                                                                                  Avg -3 (deg) = 167.5
+
+                                                                                    1606.5MHz                                                                                                                                   1606.5MHz
+                                                                        90 Avg (dBi) = -2.90
+                                                                                                                                                                                                                    90 Avg (dBi) = -2.88
+                                                                                Peak (dBi) = 1.29                                                                                                                           Peak (dBi) = 0.47
+                                                                              Avg -3 (deg) = 111.5
+                                                                                                                                                                                                                          Avg -3 (deg) = 157.5
+
+                                                                  120                         Glonass L1 240                                                                                                   120
+
+             210                                         150                                                                                                               210                 150
+
+                                          180        Theta Angle (90�)                                                                                                               180       Phi Angle (0�)
+
+                                                                  1598.5MHz          1602.5MHz             1606.5MHz                                                                                           1598.5MHz        1602.5MHz             1606.5MHz
+
+Issue: 2019                                                                                                                                                                                                                                                      12
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+Recommendation for reflow solderingCHprAoRcTeSss
+
+Issue: 2019                                                                                                      13
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+Recommendation for reflow solderingCHprAoRcTeSss
+
+Issue: 2019                                                                                                      14
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                                                            PACKAGING
+
+Taping package
+3000PCS/Reel
+30000PCS/Carton box
+
+Issue: 2019                                                                                                      15
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+Series: Ceramic Chip Antenna                                                Description: 1.575 GHz GNSS Ceramic
+
+                                                                            Chip Antenna
+
+                                                                            PART NUMBER: W3011
+
+                                                                            PACKAGING
+
+Tape size
+
+Issue: 2019                                                                                                      16
+
+In the effort to improve our products, we reserve the right to make changes judged to be necessary.
+
+CONFIDENTIAL AND PROPRIETARY INFORMATION
+
+This document contains confidential and proprietary information of Pulse Electronics, Inc. (Pulse) and is protected by copyright, trade secret and other state and federal laws.
+
+Its receipt or possession does not convey any rights to reproduce, disclose its contents, or to manufacture, use or sell anything it may describe. Reproduction, disclosure or
+
+use without specific written authorization of Pulse is strictly forbidden.
+

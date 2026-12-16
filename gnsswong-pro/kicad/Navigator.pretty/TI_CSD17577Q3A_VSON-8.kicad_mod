@@ -1,0 +1,335 @@
+(footprint "TI_CSD17577Q3A_VSON-8"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "8-Lead Plastic Dual Flat, No Lead Package (MF) - 3.3x3.3x1 mm Body [VSON] http://www.ti.com/lit/ds/symlink/csd87334q3d.pdf")
+	(tags "VSON 0.65")
+	(property "Reference" "REF**"
+		(at 0 -2.8 0)
+		(layer "F.SilkS")
+		(uuid "ae3d2de9-6bc6-478e-ae22-c8cd47f5d0b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VSON-8_3.3x3.3mm_P0.65mm_NexFET"
+		(at 0 2.8 0)
+		(layer "F.Fab")
+		(uuid "84be3cfd-bdab-4d24-993b-433765a21148")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d22847ec-20d7-4a61-8585-ab06ca4e5a70")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4733a60b-0e6f-46df-8f53-993cc4b4c312")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.75 1.5)
+		(end -1.75 1.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb7b82fc-4c97-423a-bbc5-661feb51368d")
+	)
+	(fp_line
+		(start -1.75 1.76)
+		(end 1.75 1.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5d71bb7-b895-4c31-af4d-c35828b17d8e")
+	)
+	(fp_line
+		(start -1.43 -1.74)
+		(end 1.75 -1.74)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "efdfc3ea-859d-4f6c-9172-58dd21458ac6")
+	)
+	(fp_line
+		(start 1.75 -1.74)
+		(end 1.75 -1.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b550533-cfed-45c6-8f66-3a2d306184d5")
+	)
+	(fp_line
+		(start 1.75 1.5)
+		(end 1.75 1.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1bcc72fc-fe00-4fd2-a33e-7f11be2743c6")
+	)
+	(fp_poly
+		(pts
+			(xy -1.75 -1.48) (xy -2.23 -1.48) (xy -1.75 -1.96) (xy -1.75 -1.48)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e5733be9-b9c8-464a-be27-c6a501f15186")
+	)
+	(fp_line
+		(start -2 -1.9)
+		(end -2 1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9a560c8d-95e3-41ed-b06b-2422b479a79a")
+	)
+	(fp_line
+		(start -2 -1.9)
+		(end 2 -1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7140dca2-4632-4054-ae0b-dca1c7c0d72e")
+	)
+	(fp_line
+		(start -2 1.9)
+		(end 2 1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0913a2cb-7408-45e6-affd-1bf9f2434922")
+	)
+	(fp_line
+		(start 2 -1.9)
+		(end 2 1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3c6ff953-e46e-4d4e-ab3b-ed4b279f59cc")
+	)
+	(fp_line
+		(start -1.65 -0.5)
+		(end -0.5 -1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "19ae226a-2002-4978-83e6-e24cf27f1e7e")
+	)
+	(fp_line
+		(start -1.65 1.65)
+		(end -1.65 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31103aa2-d660-4792-aba8-c14d9fb8198b")
+	)
+	(fp_line
+		(start -0.5 -1.65)
+		(end 1.65 -1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "825759f3-fc32-4aae-8719-01cac1a22fff")
+	)
+	(fp_line
+		(start 1.65 -1.65)
+		(end 1.65 1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "44d56c4f-c2ae-407c-bf63-a8ffa7bacca3")
+	)
+	(fp_line
+		(start 1.65 1.65)
+		(end -1.65 1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7bc4f267-075e-48f1-a722-4aef6a7d9f9f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.526 0.242 0)
+		(layer "F.Fab")
+		(uuid "711026d0-c1af-4e35-bd62-bad9aa25aaa9")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "" smd rect
+		(at -0.09 -0.61)
+		(size 0.57 0.738)
+		(layers "F.Paste")
+		(uuid "e01ea5a7-800d-403d-9dd5-c29b1d665a6e")
+	)
+	(pad "" smd rect
+		(at -0.09 0.61)
+		(size 0.57 0.738)
+		(layers "F.Paste")
+		(uuid "0b0adbf8-0248-4240-97c9-8dbe4387445a")
+	)
+	(pad "" smd rect
+		(at 0.86 -0.61)
+		(size 0.57 0.738)
+		(layers "F.Paste")
+		(uuid "0fcf2020-bda9-4e11-96ce-2254297fdc34")
+	)
+	(pad "" smd rect
+		(at 0.86 0.61)
+		(size 0.57 0.738)
+		(layers "F.Paste")
+		(uuid "961b8f19-605c-4cb3-bf36-13b6757fde01")
+	)
+	(pad "" smd roundrect
+		(at 1.44 -0.9725)
+		(size 0.6 0.3)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "82d54993-6901-4e41-9426-f72aad62db7b")
+	)
+	(pad "" smd roundrect
+		(at 1.44 -0.33)
+		(size 0.6 0.3)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c6db4c74-cf95-4d77-8ec1-9c44d5aa2975")
+	)
+	(pad "" smd roundrect
+		(at 1.44 0.33)
+		(size 0.6 0.3)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "fdcdc58c-959b-4420-9ba4-1045724c3ed0")
+	)
+	(pad "" smd roundrect
+		(at 1.44 0.9725)
+		(size 0.6 0.3)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "0b57bc41-84d3-4fc8-bc75-bc866be7a672")
+	)
+	(pad "1" smd roundrect
+		(at -1.44 -0.97)
+		(size 0.6 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "90346d1f-f7bc-4755-a0be-f7fa4254f47f")
+	)
+	(pad "2" smd roundrect
+		(at -1.44 -0.33)
+		(size 0.6 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d3fb5892-0344-4f58-a653-3bc06eed7763")
+	)
+	(pad "3" smd roundrect
+		(at -1.44 0.33)
+		(size 0.6 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e6381f54-7c13-46ae-8a8d-1f9608c31dc2")
+	)
+	(pad "4" smd roundrect
+		(at -1.44 0.97)
+		(size 0.6 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "75809580-f3be-4be7-b81b-fc3c12fdb5b0")
+	)
+	(pad "5" smd custom
+		(at 0.385 0)
+		(size 1.9 2.45)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 1.371 -0.72) (xy 0.95 -0.72) (xy 0.95 -0.58) (xy 1.37 -0.58) (xy 1.37 -0.08) (xy 0.95 -0.08)
+					(xy 0.95 0.08) (xy 1.37 0.08) (xy 1.37 0.58) (xy 0.95 0.58) (xy 0.95 0.72) (xy 1.37 0.72) (xy 1.37 1.225)
+					(xy -0.95 1.225) (xy -0.95 -1.225) (xy 1.371 -1.225)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "10be58f9-86ef-446c-8716-6c6a48e017b1")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/VSON-8_3.3x3.3mm_P0.65mm_NexFET.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,380 @@
+                        Table of Contents
+
+1 FEATURES & BENEFITS 1
+2 APPLICATIONS 1
+3 ORDER INFORMATION 1
+4 REFERENCE GUIDE 2
+5 EVALUATION BOARD 2
+6 MATCHING NETWORK 3
+7 RECOMMENDED FOOTPRINT AND LAYOUT 3
+8 ELECTRICAL PERFORMANCE 5
+
+   8.1 VSWR and Total Efficiency5
+   8.2 Radiation Patterns (698-960 MHz), Efficiency (%) and Gain (dBi) 6
+   8.3 Radiation Patterns (1710-2690 MHz), Efficiency (%) and Gain (dBi) 7
+9 SOLDERING CONDITIONS 8
+10 PACKAGING 8
+   10.1 Optimal Storage Conditions for Packaged Reels 8
+   10.2 Packagings and Dimensions (Unit: mm)9
+11 ANTENNA CERTIFICATION 10
+12 WELCOME ALL ANTENNA OEM/ODM PROJECTS11
+
+www.aboosty.com
+
+The materials provided herein, which are intended for illustration purposes only, are believed to be reliable and correct. However, no responsibility is further
+assumed for inaccuracies or incompleteness, and all such information shall be entirely at the user's risk. All information is subject to change without prior
+notice.
+Copyright © 2024 ShenZhen MyAntenna RF Technology Co., Ltd. All Rights Reserved.
+
+Last Update: June 2024                   TABLE OF CONTENTS
+© 2024 MyAntenna RF Technology Co., Ltd
+1 FEATURES & BENEFITS                                     2 APPLICATIONS
+
+· Low Profile                                             · 3G (UMTS) and 4G (LTE) Mobile Communication
+· Light Weight                                                  Networks
+· Easy to Integrate
+· Intended for SMD Mounting                               · Wireless Routers and Modems
+· Reduced Cost and Time-to-Market                         · Internet of Things (IoT) Devices, M2M
+                                                          · Remote Technology / Monitoring
+                                                          · Consumer Tracking
+                                                          · Smart Metering
+
+                                         Top                 Botton
+                                              8.0
+
+                49.6
+
+           3.2                           Dimensions (mm)
+                                         49.6±0.2
+Items                                    8.0±0.2
+Length                                   3.2±0.2
+Width
+Thickness
+
+3 ORDER INFORMATION
+
+Product Name                             4G/3G/2G, Cat 1, LoRa Combination SMD Antenna
+Model                                    ADCP001
+Dimensions                               49.6 x 8.0 x 3.2 mm
+Weight                                   2.63 g
+Mounting                                 SMT
+Packaging                                Tape & Reel
+MOQ                                      1500 pcs/reel
+
+                                                                                        www.aboosty.com
+
+Last Update: June 2024                                    1           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd                      410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                                             Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+4 REFERENCE GUIDE
+
+Technical Features                       698-960 MHz                1710-2690 MHz
+Max VSWR                                 6.9:1                      2.5:1
+Max Efficiency                           78.9%
+Max Return Loss                          -2.7 dB
+Peak Gain                                Up to 3.01 dBi (Typ)
+Max Input Power                          2 Watts CW
+Polarization                             Linear
+Input Impedance                          50 
+Operating Temperature                    -40ºC to +80ºC
+Relative Humidity                        10 to 70%
+
+Dimensions                               49.6 x 8.0 x 3.2 mm
+(L x W x H)
+
+All data were measured in free space and on a reference ground plane of 150 mm length, 50 mm
+width, and 1.6 mm thickness. Application data might vary.
+
+5 EVALUATION BOARD
+
+The evaluation board provides operation at 698-960, 1710-2690 MHz.
+Evaluation Board dimension: 150 x 50 x 1.6 mm
+
+Top View                                                            Back View
+
+                                                                                   www.aboosty.com
+
+Last Update: June 2024                   2                              Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd                        410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                                               Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+6 MATCHING NETWORK
+
+7 RECOMMENDED FOOTPRINT AND LAYOUT
+
+                                         Antenna Footprint and Keepout Area (Unit: mm)
+
+It's strongly recommended to place the antenna near the edge of the board. Maximum antenna
+performance is achieved by placing the antenna towards one of the corners of the PCB and with the feed
+point of the antenna as close to same corner of the PCB as possible.
+
+                                                                                        www.aboosty.com
+
+Last Update: June 2024                   3           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd     410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                            Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+                                              Recommended Matching Circut
+
+                                         Via                                                                  50.0±0.3
+
+X1                                                                                                            12.0                                            Demo Board Front View
+                       Y1
+                                                                              X1                                                                                      1.6
+X2                                                                                                    Y1
+
+X3                                                                            X2
+                       Y2
+                                                                              X3
+X4                                                                                                    Y2
+
+    5:1                                                                       X4
+
+Y4                                                                                                                      X7      X9       X11                  Demo Board Back View
+                           X6
+                           X5                                                                                               X8      X10
+
+Y3                                            Y4                                                                                                   12.0
+                                                                          X6
+                                                                          X5
+
+                                              Y3
+
+                                                                                                                                                                         Via
+
+                                                                                                          X7                X9                           X11
+
+                                                                                                              X8                              X10
+
+                                        Via                                                                       1710-2700 MHz Tuning
+                                                                                                                               5:1
+698-960 MHz Tuning
+           5:1
+
+Tag Number                     Value                                                                          Brand                                      PN
+Y1                             CAP SMD 0402 NPO 2.2pF ±0.25p 50V                                              muRata                                     D03-0200490000
+Y2                             SMD 0402 1nH ±0.3nH                                                            muRata                                     D03-0800220000
+X1                             SMD 0402 18nH ±5%                                                              muRata                                     D03-0800230000
+X2-X11                         NC
+Y3-Y4                          NC
+
+                                                                                                                                                                         www.aboosty.com
+
+Last Update: June 2024                                                                                    4                              Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd                                                                                         410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                                                                                                                    Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+8 ELECTRICAL PERFORMANCE
+
+   Note
+All data displayed in Chapter 8 were measured in free space and on a reference ground plane of 150 mm
+length, 50 mm width, and 1.6 mm thickness.
+
+8.1 VSWR and Total Efficiency
+
+                                            www.aboosty.com
+
+Last Update: June 2024                   5           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd     410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                            Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+8.2 Radiation Patterns (698-960 MHz), Efficiency (%) and Gain (dBi)
+
+PCB board size: 150 mm x 50 mm x 1.6 mm      = 90º Plane XY at 868MHz
+
+             = 0º Plane XZ at 868MHz         = 90º Plane YZ at 868MHz
+
+Gain                                     Peak Gain                                    1.2 dBi
+Efficiency                               Average Gain across the band                 -0.4 dBi
+                                         Gain Range across the band (min, max)        -7.2 to 1.2 dBi
+                                         Peak Efficiency                              73.5%
+                                         Average Efficiency across the band           53.4%
+                                         Efficiency Range across the band (min, max)  15.2 to 73.5%
+
+                                                                                                       www.aboosty.com
+
+Last Update: June 2024                   6           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd     410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                            Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+8.3 Radiation Patterns (1710-2690 MHz), Efficiency (%) and Gain (dBi)
+
+PCB board size: 150 mm x 50 mm x 1.6 mm      = 90º Plane XY at 2510 MHz
+
+ = 0º Plane XZ at 2510 MHz                   = 90º Plane YZ at 2510 MHz
+
+Gain                                     Peak Gain                                    3.0 dBi
+Efficiency                               Average Gain across the band                 1.5 dBi
+                                         Gain Range across the band (min, max)        -0.01-3.0 dBi
+                                         Peak Efficiency                              78.9%
+                                         Average Efficiency across the band           62.6%
+                                         Efficiency Range across the band (min, max)  35.2 to 78.9%
+
+                                                                                                     www.aboosty.com
+
+Last Update: June 2024                   7           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd     410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                            Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+9 SOLDERING CONDITIONS
+
+This antenna is suitable for lead free soldering.
+The reflow duration should be adjusted to create good solder joints without raising the antenna
+temperature beyond the allowed maximum of 260ºC.
+The figure below shows the temperature profile for soldering.
+
+                                                               peak temp. 260±5°C
+
+260°C                                    preheal 130-180°C
+200°C
+
+160°C
+100°C
+
+25°C                                                                               time (sec)
+ 0°C
+
+               90-180 sec                                       Max 30 sec
+
+                                                               30-60 sec
+
+10 PACKAGING
+
+10.1 Optimal Storage Conditions for Packaged Reels
+
+Temperature                              -5ºC to 40ºC
+Humidity                                 Less than 70% RH
+Shelf life                               18 months
+Storage place                            Away from corrosive gas and direct sunlight
+
+Packaging                                Reels should be stored in unopened sealed manufacturer's plastic
+                                         packaging.
+
+   Note
+Storage of open reels of antennas is not recommended due to possible oxidation of pads on antennas. If
+short-term storage is necessary, then it is highly recommended that the bag containing the antenna reel
+is re-sealed and stored in like storage conditions as in the above table.
+
+                                                                                               www.aboosty.com
+
+Last Update: June 2024                                      8           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd                        410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                                               Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+                                                                 Last Update: June 2024                                                                                 1                                      2                       3                           4              5                               6                             7                            8                                               10.2 Packagings and Dimensions (Unit: mm)
+                                                              © 2024 MyAntenna RF Technology Co., Ltd                                                 REV.                              DESCRIPTION                                                                                                                                                                                                 A
+                                                                                                                                                                                     INITIAL RELEASED                     APPD. DATE                                                                                                                                                                B
+                                                                                                                                                        A                                                                                                                                                                                                                                           C
+                                                                                                                                                                                                                          Chen 2023/11/02
+                                                                                                                                                 A
+
+                                                                                                                                                                                       Direction of feed                  Direction of discharge
+                                                                                                                                                 B
+                                                                                                                                                                                                        P04       P12.00                  P22            E]1.75
+
+                                                                                                                                                                           [D0]1.50                                                            [F]34.20
+
+                                                                                                                                                                           [S]68.40                                                                      [W]72.00  (B0)50.00         Round sprocket holes
+
+                                                                                                                                                 C
+
+                                                              9                                                                                                                                                                                                                                                                                                   2.3
+
+                                                                                                                                                                                                                                                                               T                                                                   2.3
+                                                                                                                                                                                                                                                    [KO]3.50
+                                                                                                                                                 D                                                                                                                                                                                                        13.3          100
+                                                                                                                                                                                                                          (A0)8.40                                                                                                                                                                                        D
+                                                                 Tel: +86-0755-86503881 Email: support@aboosty.com                                                                                                                                                                   330
+                                                              410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street                                                                                                                                                                                                                       M field
+Ofiice, Bao'an District, Shenzhen, Guangdong Province, China                                                                                                                                                                                                                                                                            M                         72.5
+
+                                                                                                                                                 NEote:                                                                                                                                                                  SCALE=18
+                                                                                                                                                        1.10 sprocket hole pitch cumulative tolerance ±0.20.                                                                                                                                                                                                              E
+                                                                                                                                                        2.Carrier camber is within 1 mm in 250 mm.
+                                                                                                                                                        3.All dimensions meet EIA-481-C requirements.                                                                             DIMENSIONS ARE IN MILLIMETERS   CUS P/N:                              TITLE:
+                                                                                                                                                        4.Material :BLACK PS.                                                                                                                                                   4G SMD Antenna                    4G SMD Antenna 49.6x8.0x3.2
+                                                                                                                                                        5.Thickness : 0.30±0.05mm.                                                                                                    UNLESS OTHERWISE SPECIFIED                49.6x8.0x3.2
+                                                                                                                                                        6.Packing length per 13" reel :18.624Meters.                                                                                             TOLERANCES
+                                                                                                                                                        7.Component load per 13" reel :1500 pcs.(Both leading and                                                                                                 PART NO.:
+                                                                                                                                                        trailing spaces are reserved with 26 pcs)                                                                                            ANGLES = ±3°
+                                                                                                                                                                                                                                                                                             UP TO 6 = ±0.1                     M01-0500720R0A
+
+                                                                                                                                www.aboosty.com  F D0:1.5+-00.0.1                    P0:4.0±0.10                          P:12.0±0.10                    P2:2.0±0.15                               6-40 = ±0.2    APPD:                                 DWG NO.:                                      F
+                                                                                                                                                                                                                                                         W:72.0±0.30                           40-120 = ±0.6
+                                                                                                                                                    E:1.75±0.10                      S:68.4±0.10                          F:34.2±0.15                    K0:3.5±0.10                         120-315 = ±1.0       CHKD:                                           SCALE SHEET REV.
+                                                                                                                                                                                                                                                                                         ABOVE 315 = ±1.6                                                           1:1 1/1 V01
+                                                                                                                                                    B0:50.0±0.10                     T:0.3±0.05                           A0:8.4±0.10                                     4                                       DR:
+                                                                                                                                                                                                                                                                                                   5
+                                                                                                                                                                   1                                         2                         3                                                                          6                             7                            8
+11 ANTENNA CERTIFICATION
+
+RoHS Approval                                Compliant [2011/65/EU&2015/863]
+REACH Approval                               Conform or declared [(EC)1907/2006]
+
+Hazardous material regulation conformance: A certificate of conformance is available upon request.
+Feel free to consult us for details.
+
+                                                                                  www.aboosty.com
+
+Last Update: June 2024                   10           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd      410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                             Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+             12 WELCOME ALL ANTENNA OEM/ODM PROJECTS
+
+             About ABOOSTY
+
+               10+ years in   House of Aboosty:       Factory directly Industry-leading  Professional                          Quick price
+              antenna R&D,     1M+ units annual       compettive price quality levels    team-work &                          and lead time
+             production, and   output capacity
+                                                                                            support                             estimation
+                OEM/ODM
+
+             Why Choose ABOOSTY
+
+              Innovative and     Full terminal        Co-location with      Competitive     Strict                            Prompt reply
+             patented design  devices anechoic            its custom            price    inspection                            within 24h
+
+                 solutions      chamber test
+
+             What We Provide                                                Deep Customization
+
+                OEM/ODM Services                                              · In-depth tailoring for specific applications
+                Light Customization                                           · Functional enhancements
+                                                                              · Environmental adaptations
+                  · Logo                                                      · Vertical certifications
+                  · Packaging                                                 · ...
+                  · Cables&Connectors
+
+             Custom Process
+
+             Light Customization Process
+
+             Start-up Phase            Samples Phase  Production and Delivery
+
+        You
+ABOOSTY
+
+                                                                                                                              www.aboosty.com
+
+             Last Update: June 2024                                     11              Tel: +86-0755-86503881 Email: support@aboosty.com
+             © 2024 MyAntenna RF Technology Co., Ltd                           410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                                                                         Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+Deep Customization Process
+
+           Start-up Phase
+           Samples Phase
+           Production and Delivery
+           Life-cycle Management
+
+                    Timeline (Day)
+
+                                             www.aboosty.com
+
+Last Update: June 2024                   12           Tel: +86-0755-86503881 Email: support@aboosty.com
+© 2024 MyAntenna RF Technology Co., Ltd      410, Building A, Phoenix Zhigu, No. 50 Tiezai Rd, Xixiang Street
+
+                                             Ofiice, Bao'an District, Shenzhen, Guangdong Province, China
+

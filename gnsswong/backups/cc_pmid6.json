@@ -1,0 +1,551 @@
+{
+  "collisions": [
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1030",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1026",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1023",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1019",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1015",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1011",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1008",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1004",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,1000",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,996",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,993",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,989",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "GND track@(2379,1000)-(2378,1000) d=14.5 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "GND track@(2378,1000)-(2353,1000) d=14.7 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2400,968)-(2400,972) d=12.9 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2400,972)-(2402,974) d=10.9 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2402,974)-(2435,974) d=10.9 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2435,974)-(2436,975) d=10.0 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2379,980)-(2378,980) d=5.0 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2378,980)-(2398,980) d=5.0 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2398,980)-(2400,978) d=5.0 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2400,974)-(2400,972) d=10.9 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2274,985-2455,985",
+      "net": "PMID",
+      "other": "VSYS track@(2435,974)-(2465,1004) d=6.1 need15.0"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2274,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2278,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2282,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2286,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2290,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=20.3"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2290,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2294,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=17.8"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2294,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2298,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=16.0"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2298,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2302,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=15.0"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2302,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2305,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=15.0"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2305,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2309,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=16.0"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2309,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2313,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=17.8"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2313,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "via",
+      "mine": "L1 seg@2317,985",
+      "net": "PMID",
+      "other": "GND via@(2303.558,970.163) d=20.2"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2317,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2321,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2325,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2329,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2333,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2337,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2341,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2345,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2349,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2353,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2357,985",
+      "net": "PMID",
+      "other": "GND pad@(2304,970)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2361,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2365,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2368,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2372,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2376,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2380,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2384,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2388,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2392,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2396,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2400,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2379.3,979.8)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2404,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2408,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2412,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2416,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2420,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2424,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2427,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2431,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2435,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2439,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2443,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2447,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2451,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "track",
+      "mine": "L1 2455,985-2455,950",
+      "net": "PMID",
+      "other": "VSYS track@(2435,974)-(2465,1004) d=6.1 need15.0"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,985",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,981",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,977",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,973",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,969",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,966",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,962",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,958",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,954",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "pad",
+      "mine": "L1 seg@2455,950",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975)"
+    },
+    {
+      "type": "via-pad",
+      "mine": "via@2455,950",
+      "net": "PMID",
+      "other": "VSYS pad@(2435.6,975) d=0.0"
+    }
+  ],
+  "n": 91
+}

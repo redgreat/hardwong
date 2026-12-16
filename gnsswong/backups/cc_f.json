@@ -1,0 +1,23 @@
+{
+  "collisions": [
+    {
+      "type": "via-track",
+      "mine": "via@2396,1185",
+      "net": "GND",
+      "other": "SW L1 (2422,1183)-(2410,1171) d=19.7"
+    },
+    {
+      "type": "via-track",
+      "mine": "via@2396,1185",
+      "net": "GND",
+      "other": "SW L1 (2410,1171)-(2410,1143) d=19.7"
+    },
+    {
+      "type": "via-pad",
+      "mine": "via@2396,1185",
+      "net": "GND",
+      "other": "SW pad@(2426.9,1100) d=8.2"
+    }
+  ],
+  "n": 3
+}

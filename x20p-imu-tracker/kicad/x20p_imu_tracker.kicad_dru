@@ -1,5 +1,0 @@
-(version 1)
-# JLCPCB SMD pad-to-pad capability, applicable only within the ICM-42688-P land pattern.
-(rule "ICM-42688-P internal pad spacing"
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U2' && B.Reference == 'U2'")
-  (constraint clearance (min 0.15mm)))

@@ -1,0 +1,23 @@
+{
+  "collisions": [
+    {
+      "type": "via-track",
+      "mine": "via@2323,1335",
+      "net": "PMID",
+      "other": "L_BB1 L1 (2329,1319)-(2327,1321) d=15.0"
+    },
+    {
+      "type": "via-track",
+      "mine": "via@2323,1335",
+      "net": "PMID",
+      "other": "L_BB1 L1 (2327,1321)-(2327,1405) d=4.2"
+    },
+    {
+      "type": "via-pad",
+      "mine": "via@2323,1335",
+      "net": "PMID",
+      "other": "L_BB1 pad@(2326.9,1405) d=0.0"
+    }
+  ],
+  "n": 3
+}

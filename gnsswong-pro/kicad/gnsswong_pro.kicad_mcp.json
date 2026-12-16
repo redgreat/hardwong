@@ -1,0 +1,19 @@
+{
+  "accepted_drc": [
+    {
+      "type": "courtyards_overlap",
+      "uuids": [
+        "196f0c98-f83b-4e94-99fc-1a37cc96878a",
+        "ceca53c8-6496-43bc-86ac-f7f57ddf3e4e"
+      ],
+      "descriptions": [
+        "\u5c01\u88c5 U17",
+        "\u5c01\u88c5 C6"
+      ],
+      "description": "Courtyards overlap",
+      "severity": "error",
+      "note": "C6(eMMC VDDi 1uF) \u4e0e U17 BGA courtyard \u91cd\u53e0\u5df2\u6838\u5b9e\u53ef\u63a5\u53d7\uff1a\u5c01\u88c5\u7269\u7406\u5357\u8fb9\u7f18 y32.75\uff0c0603 \u672c\u4f53\u5317\u8fb9\u7f18 y34.05\uff0c\u5b9e\u7269\u95f4\u9699 1.3mm \u6ee1\u8db3\u8d34\u88c5\uff1bcourtyard \u4e3a\u4fdd\u5b88\u77e9\u5f62\u3002\u53bb\u8026\u7535\u5bb9\u9700\u9760\u8fd1 C2 \u7403\uff08\u5357\u69fd\u552f\u4e00\u7a7a\u4f4d\uff0c\u4e1c\u897f\u4e24\u4fa7\u88ab\u6392\u963b\u548c NRST \u8d70\u7ebf\u5360\u6ee1\uff09\u3002",
+      "accepted_on": "2026-12-13"
+    }
+  ]
+}

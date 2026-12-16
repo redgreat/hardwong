@@ -1,0 +1,15 @@
+{
+  "name": "gnsswong",
+  "version": "1.1.0",
+  "private": true,
+  "description": "gnsswong GNSS + 4G tracker hardware project",
+  "type": "module",
+  "scripts": {
+    "eda:server": "node scripts/eda_bridge_server.mjs",
+    "eda:health": "node scripts/eda_exec.mjs --health",
+    "eda:exec": "node scripts/eda_exec.mjs"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  }
+}

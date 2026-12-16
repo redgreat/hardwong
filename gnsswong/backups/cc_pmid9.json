@@ -1,0 +1,53 @@
+{
+  "collisions": [
+    {
+      "type": "via",
+      "mine": "L16 seg@2521,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=21.0"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2525,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=18.4"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2529,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=16.4"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2533,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=15.2"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2537,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=14.9"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2541,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=15.7"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2545,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=17.4"
+    },
+    {
+      "type": "via",
+      "mine": "L16 seg@2549,1300",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=19.7"
+    }
+  ],
+  "n": 8
+}

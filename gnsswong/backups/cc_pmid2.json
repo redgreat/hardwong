@@ -1,0 +1,137 @@
+{
+  "collisions": [
+    {
+      "type": "track",
+      "mine": "L2 2335,1065-2335,1268",
+      "net": "PMID",
+      "other": "VSYS track@(2382,1106)-(2347,1141) d=11.9 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L2 2335,1065-2335,1268",
+      "net": "PMID",
+      "other": "VSYS track@(2347,1141)-(2347,1230) d=11.9 need15.0"
+    },
+    {
+      "type": "track",
+      "mine": "L2 2335,1065-2335,1268",
+      "net": "PMID",
+      "other": "VSYS track@(2347,1230)-(2361,1244) d=11.9 need15.0"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2335,1137",
+      "net": "PMID",
+      "other": "+3V3 via@(2313.4005,1137.4855) d=21.6"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2335,1141",
+      "net": "PMID",
+      "other": "+3V3 via@(2313.4005,1137.4855) d=21.8"
+    },
+    {
+      "type": "track",
+      "mine": "L2 2335,1268-2628,1268",
+      "net": "PMID",
+      "other": "GND track@(2506,1220)-(2506,1277) d=9.2 need15.0"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2489,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=19.3"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2493,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=15.9"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2497,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=12.9"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2501,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=10.5"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2505,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=9.3"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2509,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=9.7"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2513,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=11.5"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2517,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=14.2"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2521,1268",
+      "net": "PMID",
+      "other": "GND via@(2506.3135,1277.249) d=17.4"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2525,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=20.2"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2529,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=18.4"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2533,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=17.4"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2537,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=17.2"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2541,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=17.9"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2545,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=19.3"
+    },
+    {
+      "type": "via",
+      "mine": "L2 seg@2549,1268",
+      "net": "PMID",
+      "other": "FB_V4G via@(2535.841,1285.123) d=21.5"
+    }
+  ],
+  "n": 22
+}

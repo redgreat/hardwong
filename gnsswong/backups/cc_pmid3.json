@@ -1,0 +1,23 @@
+{
+  "collisions": [
+    {
+      "type": "track",
+      "mine": "L2 2335,1065-2335,1308",
+      "net": "PMID",
+      "other": "VSYS track@(2382,1106)-(2347,1141) d=11.9 need14.0"
+    },
+    {
+      "type": "track",
+      "mine": "L2 2335,1065-2335,1308",
+      "net": "PMID",
+      "other": "VSYS track@(2347,1141)-(2347,1230) d=11.9 need14.0"
+    },
+    {
+      "type": "track",
+      "mine": "L2 2335,1065-2335,1308",
+      "net": "PMID",
+      "other": "VSYS track@(2347,1230)-(2361,1244) d=11.9 need14.0"
+    }
+  ],
+  "n": 3
+}

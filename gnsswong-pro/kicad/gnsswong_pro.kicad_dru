@@ -1,0 +1,5 @@
+(version 1)
+# Fine-pitch land patterns. Use the fabricator's 0.15 mm SMD pad-to-pad capability for these same-footprint pads only.
+(rule "Fine-pitch package pad clearance"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == B.Reference && (A.Reference == 'U5' || A.Reference == 'U8' || A.Reference == 'U9' || A.Reference == 'U15')")
+ (constraint clearance (min 0.15mm)))
