@@ -1,0 +1,286 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "c67de72f-b848-4e28-81fb-1de565486c3d")(paper "A4")(title_block(title "GNSSWong Pro / 7 front + 3 side membrane")(rev "A"))(lib_symbols (symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))(symbol(lib_id "Connector:TestPoint")(at 238.76 38.1 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "e4b7ba34-5e7a-4ecd-9cd8-e75bf69a10f2")(property "Reference" "TP1"(at 238.76 33.02 0)(effects(font(size 1.27 1.27))))(property "Value" "J201 pad 1"(at 238.76 43.18 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 238.76 38.1 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "18228814-51d3-4f5a-872e-1a298332a7c7"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "TP1")(unit 1)))))(label "J201"(at 238.76 38.1 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "fe714fb6-4e9e-4b66-9b72-1a660d533e52"))(symbol(lib_id "Connector:TestPoint")(at 238.76 63.5 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "f31e7701-9488-40d3-b1a3-354f71b23556")(property "Reference" "TP2"(at 238.76 58.42 0)(effects(font(size 1.27 1.27))))(property "Value" "J202 pad 1"(at 238.76 68.58 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 238.76 63.5 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "8aa0697a-152f-42ba-9121-197f95ecd846"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "TP2")(unit 1)))))(label "J202"(at 238.76 63.5 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "36870d77-1b7d-43d6-8793-a8f36de57c40"))(symbol(lib_id "Connector:TestPoint")(at 238.76 88.9 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "c43a467a-8f22-4ec0-ad96-4bd9db58f2c8")(property "Reference" "TP3"(at 238.76 83.82000000000001 0)(effects(font(size 1.27 1.27))))(property "Value" "J203 pad 1"(at 238.76 93.98 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 238.76 88.9 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "0a989cdf-d17f-4744-90ad-81f390f4d13e"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "TP3")(unit 1)))))(label "J203"(at 238.76 88.9 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "809d5d08-c6c6-4834-a2d8-f0863eccb8c8"))(symbol(lib_id "Connector:TestPoint")(at 238.76 114.29999999999998 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "3540fc58-d0e5-4151-957e-54522c2e4adf")(property "Reference" "TP4"(at 238.76 109.21999999999998 0)(effects(font(size 1.27 1.27))))(property "Value" "J204 pad 1"(at 238.76 119.37999999999998 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 238.76 114.29999999999998 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "1e4c5c84-07c4-4f4f-aadc-ebc0ea5138b8"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "TP4")(unit 1)))))(label "J204"(at 238.76 114.29999999999998 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "58dd6b4e-726f-471a-9233-c1e38986e15f"))(symbol(lib_id "Connector:TestPoint")(at 238.76 139.7 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "cd806717-2f9e-41c1-926b-294196a43afc")(property "Reference" "TP5"(at 238.76 134.61999999999998 0)(effects(font(size 1.27 1.27))))(property "Value" "J205 pad 1"(at 238.76 144.78 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 238.76 139.7 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "9ae23d20-55f0-4960-8c82-04d7f0fc24a6"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "TP5")(unit 1)))))(label "J205"(at 238.76 139.7 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "95c22538-9b4d-43e0-9d1c-7c6b718a6b3a"))(symbol(lib_id "Connector:TestPoint")(at 238.76 165.1 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "a4a79537-3406-458a-951e-77994d2c1692")(property "Reference" "TP6"(at 238.76 160.01999999999998 0)(effects(font(size 1.27 1.27))))(property "Value" "J206 pad 1"(at 238.76 170.18 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 238.76 165.1 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "18c83dee-a34b-4361-bf4c-2953914cf2b5"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "TP6")(unit 1)))))(label "J206"(at 238.76 165.1 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "98b9e04f-2844-4690-8175-cad80dcbbe6f"))(symbol(lib_id "Switch:SW_Push")(at 48.26 40.64 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "3451c277-1a9b-466b-92f4-06721e7d8f72")(property "Reference" "SW1"(at 48.26 35.56 0)(effects(font(size 1.27 1.27))))(property "Value" "MENU"(at 48.26 45.72 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 48.26 40.64 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "9e1fece3-114b-4c64-8864-700dd8de00c4"))(pin "2"(uuid "374199aa-20f6-4c83-9ed8-f12211997297"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW1")(unit 1)))))(label "J201"(at 43.18 40.64 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "1b50e4ef-3a28-4045-8a1d-220bc30a9054"))(label "J204"(at 53.339999999999996 40.64 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "5e47844f-9b14-408e-9841-3e94333fad36"))(symbol(lib_id "Switch:SW_Push")(at 106.68 40.64 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "d179884f-d779-46e8-9eeb-9a1b1a6e08bf")(property "Reference" "SW2"(at 106.68 35.56 0)(effects(font(size 1.27 1.27))))(property "Value" "UP"(at 106.68 45.72 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 106.68 40.64 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "ef5c3758-1941-4379-a994-1f06a0e3bf3b"))(pin "2"(uuid "3807e162-be87-4c94-94b0-6d86355ea7d3"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW2")(unit 1)))))(label "J201"(at 101.60000000000001 40.64 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "c4255fe2-b8b9-4798-a83e-252a5c65fcfb"))(label "J205"(at 111.76 40.64 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "2591cf6a-e2ca-4d4c-beb3-8801f1f7d6e8"))(symbol(lib_id "Switch:SW_Push")(at 165.1 40.64 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "ebe8129d-f370-4422-85a2-e0f779a7356c")(property "Reference" "SW3"(at 165.1 35.56 0)(effects(font(size 1.27 1.27))))(property "Value" "BACK"(at 165.1 45.72 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 165.1 40.64 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "598e1d68-ed42-4dcd-9b0b-55b08f6e27f3"))(pin "2"(uuid "71fc0d0c-d14e-447d-b13f-72651ef7aeae"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW3")(unit 1)))))(label "J201"(at 160.01999999999998 40.64 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "312770c7-d778-4cce-b7a2-ce2fb1c2b0a0"))(label "J206"(at 170.18 40.64 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "b52cf725-b79e-46ff-a95d-80e86e439864"))(symbol(lib_id "Switch:SW_Push")(at 48.26 78.74000000000001 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "acf7f57f-a0fc-4f22-af0f-f1a30e964a31")(property "Reference" "SW4"(at 48.26 73.66000000000001 0)(effects(font(size 1.27 1.27))))(property "Value" "LEFT"(at 48.26 83.82000000000001 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 48.26 78.74000000000001 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c628f4b8-2f20-456d-b64c-07259ffbc61f"))(pin "2"(uuid "937cec90-27fa-4676-855f-b76461af6db9"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW4")(unit 1)))))(label "J202"(at 43.18 78.74000000000001 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "6d94b723-fd44-4b9e-a0bb-ab4f71b72d3d"))(label "J204"(at 53.339999999999996 78.74000000000001 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "01697eb5-7b0d-4759-b2e3-464f61b53afe"))(symbol(lib_id "Switch:SW_Push")(at 106.68 78.74000000000001 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "9d59dc54-6723-4cbe-a32f-27a128d589e3")(property "Reference" "SW5"(at 106.68 73.66000000000001 0)(effects(font(size 1.27 1.27))))(property "Value" "OK"(at 106.68 83.82000000000001 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 106.68 78.74000000000001 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "97b897fd-7701-421c-a204-7d648ca259a1"))(pin "2"(uuid "4d232b74-1ee8-4f3e-9a83-a47eed28f4bf"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW5")(unit 1)))))(label "J202"(at 101.60000000000001 78.74000000000001 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "1d40de23-12fd-4b6d-96ef-6d7d3560503e"))(label "J205"(at 111.76 78.74000000000001 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "5a8555a2-2340-49e2-b2c0-6367ca056a8d"))(symbol(lib_id "Switch:SW_Push")(at 165.1 78.74000000000001 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "e790684b-2ca9-4291-86b8-bf347e3e45bb")(property "Reference" "SW6"(at 165.1 73.66000000000001 0)(effects(font(size 1.27 1.27))))(property "Value" "RIGHT"(at 165.1 83.82000000000001 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 165.1 78.74000000000001 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "16981026-4937-4ca0-a486-cb6f638caded"))(pin "2"(uuid "ff832a7a-5d62-44fd-b857-a7f162226868"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW6")(unit 1)))))(label "J202"(at 160.01999999999998 78.74000000000001 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "9d9ca616-8a36-4aeb-a224-1e23326f6bc5"))(label "J206"(at 170.18 78.74000000000001 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "a00f59b8-9169-4f8f-8ca0-44fe98177c8c"))(symbol(lib_id "Switch:SW_Push")(at 48.26 116.84 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "dd64c84e-9a16-4951-b8c4-654c7d7d781b")(property "Reference" "SW7"(at 48.26 111.76 0)(effects(font(size 1.27 1.27))))(property "Value" "ZOOM_IN"(at 48.26 121.92 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 48.26 116.84 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "2e8b0a4a-3fd9-4f25-b412-185545722a8b"))(pin "2"(uuid "a3eb73ef-732f-4b10-bfe5-f1270da07595"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW7")(unit 1)))))(label "J203"(at 43.18 116.84 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "f59e78db-5885-4e1f-9bf0-dcf7bfa427c6"))(label "J204"(at 53.339999999999996 116.84 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "f1c09955-090b-4f1e-ba8c-f142fe699ce5"))(symbol(lib_id "Switch:SW_Push")(at 106.68 116.84 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "bebde5f9-f41a-4317-8406-ba9c8c2dc7e5")(property "Reference" "SW8"(at 106.68 111.76 0)(effects(font(size 1.27 1.27))))(property "Value" "DOWN"(at 106.68 121.92 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 106.68 116.84 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "b676954a-7dfb-4d27-a4c9-44da84f25186"))(pin "2"(uuid "e0e15b66-ccbc-47e5-bc50-3ac53e6d34ed"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW8")(unit 1)))))(label "J203"(at 101.60000000000001 116.84 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "6727ad04-0525-4f56-a106-25881e57976e"))(label "J205"(at 111.76 116.84 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "5606c00c-741c-4fe1-a050-7e5f535cdab4"))(symbol(lib_id "Switch:SW_Push")(at 165.1 116.84 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "58f7ca33-900c-449d-824d-bab02b42ee10")(property "Reference" "SW9"(at 165.1 111.76 0)(effects(font(size 1.27 1.27))))(property "Value" "ZOOM_OUT"(at 165.1 121.92 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 165.1 116.84 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "39f5e255-e434-4e06-9283-b7efd2493325"))(pin "2"(uuid "1f93dd81-6d0d-49da-9dce-e76d473dc387"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW9")(unit 1)))))(label "J203"(at 160.01999999999998 116.84 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "f89ad0ab-8ccc-4d67-84f9-2cd316cfe79c"))(label "J206"(at 170.18 116.84 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "a70ea73c-4c94-4430-8c6a-fc7b17433eb2"))(symbol(lib_id "Switch:SW_Push")(at 48.26 154.94 0)(unit 1)(in_bom no)(on_board no)(dnp no)(uuid "6f4ac401-88cf-401e-aea8-3c8454920541")(property "Reference" "SW10"(at 48.26 149.85999999999999 0)(effects(font(size 1.27 1.27))))(property "Value" "SLEEP_WAKE"(at 48.26 160.02 0)(effects(font(size 1.27 1.27))))(property "Footprint" ""(at 48.26 154.94 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "2f115728-54db-4bf5-861a-cf88f7b451ea"))(pin "2"(uuid "bba83f3e-bb89-4df6-bb00-153fe2e5cf3c"))(instances(project "membrane"(path "/c67de72f-b848-4e28-81fb-1de565486c3d"(reference "SW10")(unit 1)))))(label "J201"(at 43.18 154.94 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "7ef471a2-110a-4482-ae06-ced03707f7cc"))(label "J202"(at 53.339999999999996 154.94 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "8b2305fe-d26b-4d48-85ab-81fbb9ea3c2c"))(text "GNSSWong Pro   /   6 leads   /   scan one low with all others Hi-Z   /   single press"(at 30.48 15.24 0)(effects(font(size 2 2))(justify left bottom))))

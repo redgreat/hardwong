@@ -1,0 +1,4 @@
+stiffener 9.565
+bend 9.565
+lcd 12.735
+keys 11.515

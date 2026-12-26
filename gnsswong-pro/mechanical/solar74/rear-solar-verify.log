@@ -1,0 +1,12 @@
+pair tray tailLTE 0.92969
+pair tray tailLTEKeepout 57.14274
+pair tray usbcap 29.01734
+pair tray usbTether 5.87008
+pair bond tailLTEKeepout 0.64326
+pair tailLTE tailLTEKeepout 92.62181
+pair tailLTE usbcap 15.70629
+pair tailLTEKeepout bezel 10.19258
+pair tailLTEKeepout usbcap 16.53311
+pair usbcap usbTether 7.46625
+pair usbTether usbTetherAnchor 2.6887
+finished

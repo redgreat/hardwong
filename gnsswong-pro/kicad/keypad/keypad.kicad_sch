@@ -1,0 +1,286 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "82ae37cb-be37-4cb1-ab23-619f053ac497")(paper "A4")(title_block(title "GNSSWong Pro / front keypad")(rev "A"))(lib_symbols (symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))(symbol(lib_id "Connector:TestPoint")(at 210.82 40.64 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid "eb8b0842-ef6e-4dc7-a080-acb9f1b264d4")(property "Reference" "TP1"(at 210.82 35.56 0)(effects(font(size 1.27 1.27))))(property "Value" "ROW1"(at 210.82 45.72 0)(effects(font(size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"(at 210.82 40.64 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "817bd499-2ce6-4479-b7a0-c2ce5005b6e6"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "TP1")(unit 1)))))(label "ROW1"(at 210.82 40.64 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "26cb2a08-4062-4f6d-bcae-47c2aab5da9f"))(symbol(lib_id "Switch:SW_Push")(at 149.85999999999999 43.18 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "0193d331-eb22-4a5a-835b-b67212138e2e")(property "Reference" "SW1"(at 149.85999999999999 38.1 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 149.85999999999999 48.26 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 149.85999999999999 43.18 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "8c870d03-d1d4-48f9-92d0-59165393c903"))(pin "2"(uuid "5ea57bbe-6946-45d9-9031-f0a978609c40"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW1")(unit 1)))))(label "ROW1"(at 144.77999999999997 43.18 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "7f2c8ef8-c71e-499d-a668-779d2fa7a531"))(label "COL1"(at 154.94 43.18 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "b7b590bc-2864-4240-a009-4fa55e9e53dc"))(symbol(lib_id "Switch:SW_Push")(at 99.06 43.18 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "a38ca511-1b4c-4ab6-966d-9c545200cce5")(property "Reference" "SW2"(at 99.06 38.1 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 99.06 48.26 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 99.06 43.18 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "573f212a-ce47-4908-a595-e0265ace9eb2"))(pin "2"(uuid "31fb64a8-df96-4b50-95ce-9909f17253af"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW2")(unit 1)))))(label "ROW1"(at 93.98 43.18 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "2dcf00d5-2159-4a02-a0de-6fc0e38d76b2"))(label "COL2"(at 104.14 43.18 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "ccfea988-32cb-44c8-a4a7-9ed7a60e342c"))(symbol(lib_id "Switch:SW_Push")(at 48.26 43.18 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "2ef49c88-7e9e-468b-97e0-f1e6201d75d8")(property "Reference" "SW3"(at 48.26 38.1 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 48.26 48.26 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 48.26 43.18 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "995f3035-e8b8-462e-b46d-34841a511646"))(pin "2"(uuid "677a7189-062d-4165-90b6-18243b1d4332"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW3")(unit 1)))))(label "ROW1"(at 43.18 43.18 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "493e2075-7669-4404-9f5d-f7801164b3dd"))(label "COL3"(at 53.339999999999996 43.18 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "931a4033-bf44-4539-92b8-2e37e45c4b5d"))(symbol(lib_id "Connector:TestPoint")(at 210.82 66.03999999999999 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid "9ace958e-c411-4dd1-bca4-01a358da98c7")(property "Reference" "TP2"(at 210.82 60.959999999999994 0)(effects(font(size 1.27 1.27))))(property "Value" "ROW2"(at 210.82 71.11999999999999 0)(effects(font(size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"(at 210.82 66.03999999999999 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "4a96bb1a-47f4-4e1a-a7f3-f56539a17f20"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "TP2")(unit 1)))))(label "ROW2"(at 210.82 66.03999999999999 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "caa140bd-ca1b-42b8-bc8f-ce4843f39b23"))(symbol(lib_id "Switch:SW_Push")(at 149.85999999999999 81.28 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "8e88752b-5739-4e5c-9674-1abc964ce480")(property "Reference" "SW4"(at 149.85999999999999 76.2 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 149.85999999999999 86.36 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 149.85999999999999 81.28 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "9c2d04ed-fd84-4212-8420-4a6c14c1cc96"))(pin "2"(uuid "65d4020b-474e-4355-818c-ce1b080ca5ec"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW4")(unit 1)))))(label "ROW2"(at 144.77999999999997 81.28 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "681d269f-c3c7-4d9d-afa8-0b803e0dbcc2"))(label "COL1"(at 154.94 81.28 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "bad56630-18f3-4297-bd20-8b5944119889"))(symbol(lib_id "Switch:SW_Push")(at 99.06 81.28 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "1f2a6f6e-7238-4cd5-bbac-267bf7a749f4")(property "Reference" "SW5"(at 99.06 76.2 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 99.06 86.36 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 99.06 81.28 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "279e2b76-49f4-451c-9241-7cb02249c9c8"))(pin "2"(uuid "219366dd-2f55-473a-bb9c-475d0dd84b9f"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW5")(unit 1)))))(label "ROW2"(at 93.98 81.28 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "10f251bb-9449-4686-b360-feb61a2d9fcb"))(label "COL2"(at 104.14 81.28 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "4eca0f41-00e8-4666-8545-d603934448a8"))(symbol(lib_id "Switch:SW_Push")(at 48.26 81.28 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "2d5caa5d-aae0-43af-87fd-ea18fe5be757")(property "Reference" "SW6"(at 48.26 76.2 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 48.26 86.36 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 48.26 81.28 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "56d29762-8d5b-4009-be3b-8cde998a4861"))(pin "2"(uuid "b8128956-e602-461e-98bb-619dd159bd94"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW6")(unit 1)))))(label "ROW2"(at 43.18 81.28 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "de63c45d-4024-4959-b538-392200807545"))(label "COL3"(at 53.339999999999996 81.28 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "331c6ba5-6e52-4f1c-ae50-11607c4a1772"))(symbol(lib_id "Connector:TestPoint")(at 210.82 91.44 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid "e95d063b-5986-438b-9b81-f30364b4804d")(property "Reference" "TP3"(at 210.82 86.36 0)(effects(font(size 1.27 1.27))))(property "Value" "ROW3"(at 210.82 96.52 0)(effects(font(size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"(at 210.82 91.44 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "179d2aac-8faf-4d54-97e0-b89ca547f6d7"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "TP3")(unit 1)))))(label "ROW3"(at 210.82 91.44 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "82f66dc7-8f19-4dc3-a75e-1b5be4b87987"))(symbol(lib_id "Switch:SW_Push")(at 149.85999999999999 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "3c15e50b-28d3-49ac-830e-3736cfbd255d")(property "Reference" "SW7"(at 149.85999999999999 114.3 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 149.85999999999999 124.46 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 149.85999999999999 119.38 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "8a164163-3bf8-4e3c-b6b7-e2b5b1c778b6"))(pin "2"(uuid "d4340cf0-2f16-4615-92ee-8024b087bfd9"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW7")(unit 1)))))(label "ROW3"(at 144.77999999999997 119.38 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "c0c4591f-70ed-485f-8574-d91f9b61bca4"))(label "COL1"(at 154.94 119.38 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "9163ab15-b4c1-4be5-b795-7125d32e5871"))(symbol(lib_id "Switch:SW_Push")(at 99.06 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "6a408f59-8242-401f-ba71-b76a36b0c982")(property "Reference" "SW8"(at 99.06 114.3 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 99.06 124.46 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 99.06 119.38 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "637b2f1a-8079-42cb-b57a-ec355c058286"))(pin "2"(uuid "4b2b2c30-8be0-4595-a8da-0ca5d39d69c5"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW8")(unit 1)))))(label "ROW3"(at 93.98 119.38 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "365ad5d8-aeff-4b06-b901-27d26bb7b3a4"))(label "COL2"(at 104.14 119.38 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "f005938e-7563-41f9-9f2b-785e7900b570"))(symbol(lib_id "Switch:SW_Push")(at 48.26 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "2e42a2a4-0dd6-4c99-bdf4-b816df816ece")(property "Reference" "SW9"(at 48.26 114.3 0)(effects(font(size 1.27 1.27))))(property "Value" "KMR221LFS"(at 48.26 124.46 0)(effects(font(size 1.27 1.27))))(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"(at 48.26 119.38 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "d1c98f9d-55bc-426a-8b46-39e6f3d109b6"))(pin "2"(uuid "dbc519c3-c8cb-4fbe-ad31-b3186d872eba"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "SW9")(unit 1)))))(label "ROW3"(at 43.18 119.38 180)(effects(font(size 1.27 1.27))(justify right bottom))(uuid "5cda73e4-3b62-4925-9e2e-bdcc3f86d241"))(label "COL3"(at 53.339999999999996 119.38 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "949d5eaf-a33f-480e-9fe1-30e50dbf6d99"))(symbol(lib_id "Connector:TestPoint")(at 248.92 40.64 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid "7a62503d-4844-4d69-817d-0bb5d10bf761")(property "Reference" "TP4"(at 248.92 35.56 0)(effects(font(size 1.27 1.27))))(property "Value" "COL1"(at 248.92 45.72 0)(effects(font(size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"(at 248.92 40.64 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "c22f57ee-7ac3-4396-92bf-8c7caf6375ff"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "TP4")(unit 1)))))(label "COL1"(at 248.92 40.64 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "576fa028-73e8-493a-bdcf-2fa0ff37d8dc"))(symbol(lib_id "Connector:TestPoint")(at 248.92 66.03999999999999 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid "92b957b4-b4c5-4b2f-b8e2-cb6577538320")(property "Reference" "TP5"(at 248.92 60.959999999999994 0)(effects(font(size 1.27 1.27))))(property "Value" "COL2"(at 248.92 71.11999999999999 0)(effects(font(size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"(at 248.92 66.03999999999999 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "61bb0723-66ad-43e9-8be0-10f5ea1eb12a"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "TP5")(unit 1)))))(label "COL2"(at 248.92 66.03999999999999 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "6c43d217-5dc2-4c8b-8d7b-afeee7d0a331"))(symbol(lib_id "Connector:TestPoint")(at 248.92 91.44 0)(unit 1)(in_bom no)(on_board yes)(dnp no)(uuid "e5102420-55a2-423d-94ce-889af1da6645")(property "Reference" "TP6"(at 248.92 86.36 0)(effects(font(size 1.27 1.27))))(property "Value" "COL3"(at 248.92 96.52 0)(effects(font(size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"(at 248.92 91.44 0)(effects(font(size 1.27 1.27))(hide yes)))(pin "1"(uuid "0e461e6b-9e25-4e6e-bd1f-5a8edc64dfe2"))(instances(project "keypad"(path "/82ae37cb-be37-4cb1-ab23-619f053ac497"(reference "TP6")(unit 1)))))(label "COL3"(at 248.92 91.44 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "6c699fe3-8ec8-454f-84c9-1f8ad4e87576"))(text "GNSSWong Pro   /   KMR221LFS   /   3 x 3   /   single-key scan"(at 30.48 15.24 0)(effects(font(size 2 2))(justify left bottom))))

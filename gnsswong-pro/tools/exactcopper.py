@@ -28,10 +28,17 @@ def extract(boardpath, outjson):
         ref = fp.GetReference()
         for p in fp.Pads():
             pos = p.GetPosition()
+            w_mm = pcbnew.ToMM(p.GetSizeX()); h_mm = pcbnew.ToMM(p.GetSizeY())
+            shape_id = int(p.GetShape())
+            if shape_id == 6:  # PAD_SHAPE_CUSTOM: primitives can exceed the nominal size
+                bb = p.GetBoundingBox()
+                w_mm = max(w_mm, pcbnew.ToMM(bb.GetWidth()))
+                h_mm = max(h_mm, pcbnew.ToMM(bb.GetHeight()))
             data["pads"].append({
                 "ref":ref,"pad":p.GetPadName(),"net":p.GetNetname(),
                 "x":pcbnew.ToMM(pos.x),"y":pcbnew.ToMM(pos.y),
-                "w":pcbnew.ToMM(p.GetSizeX()),"h":pcbnew.ToMM(p.GetSizeY()),
+                "w":w_mm,"h":h_mm,
+                "shape":shape_id,
                 "rot":p.GetOrientation().AsDegrees() if hasattr(p.GetOrientation(),"AsDegrees") else 0,
                 "shape":str(p.GetShape()),
                 "back": p.IsFlipped(),

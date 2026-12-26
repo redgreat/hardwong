@@ -1,0 +1,26 @@
+print\01-housing.3mf 2 [186.  211.4  22.9]
+print\02-tray-keys.3mf 7 [117.4  89.3  22.1]
+print\03-flex-fit.3mf 2 [77.4 37.8 10. ]
+print\04-window-fit.3mf 1 [55.2 72.5  1.2]
+print\05-seal-fit.3mf 1 [183.    94.     1.17]
+base True 64913.45056982348
+boot True 714.8175107378805
+deck True 5849.849646883756
+lens True 3132.1532884369244
+lid True 64032.40662480286
+seal True 859.9942289581292
+stem True 121.92690441237202
+stopper True 668.7289273054048
+['PCB0', 'SMD1', 'SMD2', 'SMD3', 'SMD4'] ['MHF I coax_75', 'MHF I coax_76', 'MHF I coax_77', 'MHF I coax_78', 'MHF I coax_79', 'base0', 'deck0', 'boot0', 'stem0', 'stem1', 'stem2', 'stem3', 'stem4', 'stem5', 'stopper0', 'seal0', 'lid0', 'lens0']
+APEM 1055 0 []
+SMD 1279 0 []
+ADFGP 1624 0 []
+MHF 3176 0 []
+MHF 1905 0 []
+PCB 20 0 []
+reimport [-4.14, -92.7, -5.6, 174.0, 5.7, 36.4]
+Bambu Studio --info 01-housing.3mf 0 Success.
+Bambu Studio --info 02-tray-keys.3mf 0 Success.
+Bambu Studio --info 03-flex-fit.3mf 0 Success.
+Bambu Studio --info 04-window-fit.3mf 0 Success.
+Bambu Studio --info 05-seal-fit.3mf 0 Success.

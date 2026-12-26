@@ -1,0 +1,31 @@
+tray
+bond
+solarGlass
+solarCell
+joystick
+membrane
+stickshaft
+stickCup
+gaiter
+stick
+rod0
+function0
+rod1
+function1
+tailboard
+tailLTE
+bezel
+lens
+lensadhesive
+zoom0
+zoom1
+powerTop
+cardDoorStudy
+Traceback (most recent call last):
+  File "D:\wangcw\Documents\github\hardwong\gnsswong-pro\mechanical\solar74\build.py", line 103, in <module>
+    add('grip'+str(side),cut(block(side*41.15-(.7 if side<0 else 0),-27,-8,35,6,1.1,3,'x'),back),ink,'soft')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wangcw\Documents\github\hardwong\gnsswong-pro\mechanical\solar74\build.py", line 30, in block
+    s=f.Shape()
+      ^^^^^^^^^
+OCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done

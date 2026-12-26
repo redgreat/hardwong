@@ -62,7 +62,8 @@ class AStarRouter4:
         came={}
         pushed=0
         trust = getattr(self,"trust_start",False)
-        for li in range(NL):
+        seed_layers = getattr(self,"start_layers",None) or list(range(NL))
+        for li in seed_layers:
             if trust or self.cell_clear(start[0],start[1],layers[li],net):
                 st=(start[0],start[1],li)
                 gscore[st]=0

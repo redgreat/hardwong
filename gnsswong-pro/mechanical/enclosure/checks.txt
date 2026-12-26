@@ -1,0 +1,29 @@
+base True 55204.4215742948
+boot True 678.8943828997284
+deck True 5801.294860129449
+lens True 3132.119878567218
+lid True 66919.59129522933
+seal True 867.4338299989735
+stem True 55.72386245770898
+stopper True 622.8636994954244
+6 stems cleared at 0.15, 0.35 and 0.55 mm (rigid bodies only)
+10 rear screw entries, 4 mm head tool envelope, 2 mm shanks, pilot probes clear
+USB body 12 x 7.2 reaches Y64 with cap removed
+print\01-housing.3mf 2 [186.  202.5  24.2]
+print\02-tray-keys.3mf 7 [117.4  89.3   8.6]
+print\03-flex-fit.3mf 2 [77.15 37.8  10.  ]
+print\04-window-fit.3mf 1 [55.2 72.5  1.2]
+print\05-seal-fit.3mf 1 [183.    96.5    1.17]
+['PCB0', 'SMD1', 'SMD2', 'SMD3', 'SMD4'] ['MHF I coax_75', 'MHF I coax_76', 'MHF I coax_77', 'MHF I coax_78', 'MHF I coax_79', 'base0', 'deck0', 'boot0', 'stem0', 'stem1', 'stem2', 'stem3', 'stem4', 'stem5', 'stopper0', 'seal0', 'lid0', 'lens0']
+APEM 1252 0 []
+SMD 1279 0 []
+ADFGP 1624 0 []
+MHF 4436 0 []
+MHF 643 0 []
+PCB 20 0 []
+Bambu Studio --info 01-housing.3mf 0 Success.
+Bambu Studio --info 02-tray-keys.3mf 0 Success.
+Bambu Studio --info 03-flex-fit.3mf 0 Success.
+Bambu Studio --info 04-window-fit.3mf 0 Success.
+Bambu Studio --info 05-seal-fit.3mf 0 Success.
+reimport [-4.14, -85.5, -5.6, 174.0, 2.0, 36.4]

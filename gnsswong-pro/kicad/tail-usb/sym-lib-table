@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Navigator")(type "KiCad")(uri "${KIPRJMOD}/../power-rev/Navigator.kicad_sym")(options "")(descr ""))
+)

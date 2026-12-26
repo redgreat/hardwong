@@ -1,0 +1,103 @@
+(footprint "XGL5020"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Coilcraft XGL5020 Doc 1620-1")
+	(tags "XGL5020")
+	(property "Reference" "L5"
+		(at -3 -0.9 180)
+		(layer "F.Fab")
+		(uuid "bb669c05-b649-495f-a7e2-8ede242b42a2")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Value" "XGL5020-222MEC 2.2uH"
+		(at 0 2.28 0)
+		(layer "F.Fab")
+		(uuid "ecfd95ce-1e41-4a09-95a2-ff268aa2247a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eacb408f-e4d8-4828-b8c0-e9f0c011ec74")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be080633-8cd3-4396-82b3-67d7cc3e12a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0533b594-bc19-45d7-85af-42cfffdfab9c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "gnsswong_pro.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.99 3.09)
+		(end 2.99 -3.09)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "06e4d0fd-04c1-4a91-ad9f-2132a53c50bd")
+	)
+	(fp_rect
+		(start -2.64 2.74)
+		(end 2.64 -2.74)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "30e474ac-4414-4fe3-ab27-38f04ce2f1ea")
+	)
+	(pad "1" smd rect
+		(at -1.655 0)
+		(size 1.18 4.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0e9bc4a1-a40a-4eac-bf89-3f3a7d5ffe56")
+	)
+	(pad "2" smd rect
+		(at 1.655 0)
+		(size 1.18 4.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a947266d-f1c1-46d3-ab33-cf510d9af1c3")
+	)
+	(embedded_fonts no)
+)

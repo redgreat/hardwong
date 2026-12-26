@@ -1,0 +1,135 @@
+"""GNSSWong Pro / 74 mm. Run with OCP, from this directory."""
+import math,sys,json
+from pathlib import Path
+sys.path.insert(0,'../source')
+from occ27 import *
+from OCP.BRepPrimAPI import BRepPrimAPI_MakeBox,BRepPrimAPI_MakeCylinder
+from OCP.BRepFilletAPI import BRepFilletAPI_MakeFillet
+from OCP.BRepAlgoAPI import BRepAlgoAPI_Cut,BRepAlgoAPI_Fuse
+from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
+from OCP.BRepMesh import BRepMesh_IncrementalMesh
+from OCP.StlAPI import StlAPI_Writer
+from OCP.BRepCheck import BRepCheck_Analyzer
+from OCP.TopAbs import TopAbs_EDGE
+from OCP.TopoDS import TopoDS
+from OCP.gp import gp_Pnt,gp_Ax1,gp_Dir,gp_Vec,gp_Trsf
+Path('stl').mkdir(exist_ok=True)
+def move(s,x,y,z,axis=(0,0,1),angle=0):
+ t=gp_Trsf();t.SetRotation(gp_Ax1(gp_Pnt(),gp_Dir(*axis)),math.radians(angle));t.SetTranslationPart(gp_Vec(x,y,z));return BRepBuilderAPI_Transform(s,t,False).Shape()
+def block(x,y,z,w,h,d,r=0,axis='z'):
+ # lower axial coordinate and centred cross section
+ if w==h==2*r:s=BRepPrimAPI_MakeCylinder(r,d).Shape()
+ else:
+  s=BRepPrimAPI_MakeBox(gp_Pnt(-w/2,-h/2,0),w,h,d).Shape()
+  if r:
+   e=TopExp_Explorer(s,TopAbs_EDGE);f=BRepFilletAPI_MakeFillet(s)
+   while e.More():
+    a=TopoDS.Edge(e.Current());bb=bounds(a)
+    if bb[5]-bb[2]>d*.9:f.Add(r,a)
+    e.Next()
+   s=f.Shape()
+ ax,angle={'x':((1,1,1),120),'y':((1,0,0),-90),'z':((0,0,1),0)}[axis]
+ return move(s,x,y,z,ax,angle),f'translate([{x},{y},{z}]) rotate(a={angle},v={list(ax)}) rr({w},{h},{d},{r});'
+def op(k,a,*b):
+ s=a[0]
+ for t in b:s=(BRepAlgoAPI_Cut if k=='difference' else BRepAlgoAPI_Fuse)(s,t[0]).Shape()
+ return s,k+'(){'+a[1]+''.join(t[1] for t in b)+'}'
+def cut(a,*b):return op('difference',a,*b)
+def join(a,*b):return op('union',a,*b)
+def cyl(x,y,z,d,h,ax='z'):return block(x,y,z,d,d,h,d/2,ax)
+def body(i,z,d):return block(0,-1,z,84-2*i,114-2*i,d,8-i)
+parts={};objects=[]
+def add(name,part,color,group='case'):
+ s,code=part
+ from OCP.gp import gp_Ax2
+ mirror=gp_Trsf();mirror.SetMirror(gp_Ax2(gp_Pnt(),gp_Dir(1,0,0)))
+ s=BRepBuilderAPI_Transform(s,mirror,True).Shape()
+ code='mirror([1,0,0])'+code
+ assert BRepCheck_Analyzer(s).IsValid(),name
+ BRepMesh_IncrementalMesh(s,.025,False,.22,True)
+ writer=StlAPI_Writer();writer.ASCIIMode=False;assert writer.Write(s,'stl/'+name+'.stl')
+ parts[name]=[color,group,code];objects.append(s);print(name,flush=True)
+ink='202b32';dark='131d23';rubber='31424a';orange='f58029';silver='84979f'
+keys=[14.2-i*11.5 for i in range(6)]
+posts=[(-34.7,47.7),(-34.7,-47.7),(34.7,31.575),(34.7,-47.8)]
+# Rear shell, four pilots and rails around the swollen envelope.
+back=cut(body(0,-19.2,24),body(3.35,-17,24))
+for x,y in posts:back=join(back,cut(cyl(x,y,-17.2,4.2,17.2),cyl(x,y,-8,1.15,9)))
+for x,y,w,h in [(-25.4,-17.5,1.6,65),(32.4,-17.5,1.6,65),(3.5,-51.35,55,1.5),(3.5,16.35,55,1.5)]:
+ back=join(back,block(x,y,-17.2,w,h,9,.45))
+# Flat on H4 below the rear of the last switch
+back=cut(back,block(34.7,-44.9,-3.0,5,3,3.2))
+# Narrow gland filled during assembly. Side openings remain below the bond.
+groove=cut(body(.95,3.95,1.2),body(2.35,3.85,1.5))
+back=cut(back,groove,cyl(-25,51,-.465,7.15,7,'y'),block(37,24.6,-1.815,12.6,6.6,8,2.25,'x'))
+for y in keys:back=cut(back,cyl(37,y,-.80,3.5,7,'x'),cyl(41.45,y,-.8,7.25,2,'x'))
+add('tray',back,ink)
+add('bond',cut(body(1.05,4,0.8),body(2.25,3.8,1.2)),orange,'seal')
+# Front: recessed adhesive lens and relieved grip.
+front=cut(body(0,4.8,9.6),body(3.35,4,8.15),block(6,24.66,11.5,55,38,4,2),block(6,24.66,12.75,62.4,46.4,3,4.2))
+for i in range(5):front=cut(front,block(0,-26-i*5,13.75,56-3*i,2,1.6,.94))
+for i in range(7):front=cut(front,block(-34,40-i*5.35,13.7,5,2.6,1.5,1.2))
+add('bezel',front,rubber)
+add('lens',block(6,24.66,13.05,62,46,1.2,4),'30424a','lens')
+add('lensadhesive',cut(block(6,24.66,12.75,61.5,45.5,.30,3.8),block(6,24.66,12.5,56,39,1,2.4)),dark,'seal')
+for i,y in enumerate(keys):
+ boot=join(cyl(37.45,y,-.8,2.5,4.35,'x'),cyl(41.5,y,-.8,7,.7,'x'),cyl(42.1,y,-.8,5.25,1.25,'x'))
+ add('button'+str(i+1),boot,orange if i==4 else dark,'soft')
+ add('switch'+str(i+1),block(34.25,y,-1.55,5.5,5.5,1.45,.25),'59636b','mock')
+plug=join(block(38.35,24.6,-1.815,12.15,6.15,3.95,2.1,'x'),block(42,24.6,-1.815,13.35,9,1.8,2.9,'x'))
+for x in (39,40.7):plug=join(plug,block(x,24.6,-1.815,12.85,6.85,.52,2.36,'x'))
+add('usbcap',plug,orange,'soft')
+add('smaSeal',cut(cyl(-25,56,-.465,10,1,'y'),cyl(-25,55.9,-.465,6.45,1.2,'y')),dark,'seal')
+add('nut',cut(cyl(-25,57,-.465,9.5,1.8,'y'),cyl(-25,56.8,-.465,6.4,2.2,'y')),'b98b42','mock')
+add('cell',block(3.5,-17.5,-16.7,55,65,9.5,3),'a7b5bd','cell')
+add('swelling',block(3.5,-17.5,-7.2,55,65,2,3),'f29143','allowance')
+add('tabit',block(0,35.5,-16.8,59,28,.2,1),'d3a044','antenna')
+add('display',block(6,24.66,6.13,60,49.5,5.6,.45),dark,'lcd')
+add('view',block(6,24.66,11.73,51.94,34.62,.1,.3),'bbc980','lcd')
+add('socket',cut(block(6,-10.69,1.615,24.5,6.05,1.85,.3),block(6,-8.95,2.78,19.6,3.8,.44,.1)),'dedbcf','mock')
+add('stiffener',block(6,-6.49,2.85,19,8,.30),'d49432','lcd')
+# R1.2 centreline, 0.73 vertical, 8 stiffener. Profile lies in YZ.
+from OCP.BRepBuilderAPI import BRepBuilderAPI_MakePolygon,BRepBuilderAPI_MakeFace
+from OCP.BRepPrimAPI import BRepPrimAPI_MakePrism
+pts=[]
+for i in range(17):
+ a=i*math.pi/32;pts.append((-.09-1.2*math.sin(a),4.93+1.2*math.cos(a),-math.sin(a),math.cos(a)))
+for i in range(17):
+ a=i*math.pi/32;pts.append((-2.49+1.2*math.cos(a),4.2-1.2*math.sin(a),-math.cos(a),math.sin(a)))
+outline=[(y+k*dx,z+k*dz) for k,seq in [(.065,pts),(-.065,pts[::-1])] for y,z,dx,dz in seq]
+poly=BRepBuilderAPI_MakePolygon()
+for y,z in outline:poly.Add(gp_Pnt(-3.5,y,z))
+poly.Close();s=BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(poly.Wire()).Face(),gp_Vec(19,0,0)).Shape()
+add('flex',(s,'translate([-3.5,0,0])rotate(a=120,v=[1,1,1])linear_extrude(19)polygon('+str([list(i) for i in outline])+');'),'dc943b','lcd')
+add('lcdfoam',cut(block(6,24.66,11.73,59.6,49,.42,.45),block(6,24.66,11.6,56.2,40,1,2.3)),dark,'seal')
+add('pad',block(3.5,-17.5,-17,52,62,.3,2),'78878c','seal')
+add('antpad',block(0,35.5,-17,59,28,.2,1),dark,'seal')
+add('mhf',cyl(-7,28,2.87,3.2,1.81),'bf9d69','mock')
+# Coaxial cable passage, nominal OD 1.13, radius 3.2
+def turn(y,z,start,end):
+ pts=[]
+ for r,angles in [(3.765,range(start,end+1,3)),(2.635,range(end,start-1,-3))]:
+  for a in angles:pts.append([y+r*math.cos(math.radians(a)),z+r*math.sin(math.radians(a))])
+ m=BRepBuilderAPI_MakePolygon()
+ for yy,zz in pts:m.Add(gp_Pnt(-7.565,yy,zz))
+ m.Close()
+ return BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(m.Wire()).Face(),gp_Vec(1.13,0,0)).Shape(),'translate([-7.565,0,0])rotate(a=120,v=[1,1,1])linear_extrude(1.13)polygon('+str(pts)+');'
+add('coax',join(cut(block(-7,38.1,3.985,1.13,20.2,1.13),cyl(-7,28,2.87,3.2,1.81)),turn(48.2,1.35,0,90),block(-7,51.4,-12.15,1.13,1.13,13.5),turn(48.2,-12.15,-90,0),block(-7,44.1,-15.915,1.13,8.2,1.13)),dark,'antenna')
+Path('parts.json').write_text(json.dumps(parts))
+with open('GNSSWong74.scad','w') as f:
+ print('''// assembly, tray, bezel, button1 .. button6, usbcap, etc.
+part="assembly";
+$fn=64;
+module rr(w,h,d,r){ if(2*r==w && w==h)cylinder(r=r,h=d);else linear_extrude(d)offset(r=r)square([w-2*r,h-2*r],center=true);}''',file=f)
+ for n,(col,g,code) in parts.items():
+  print('if(part=="'+n+'" || part=="assembly")color("#'+col+'",'+str(.25 if n in ['bezel','lens','swelling'] else 1)+')'+code,file=f)
+ print('if(part=="assembly")color("#196858")translate([0,0,0])import("board.stl");',file=f)
+if 'step' in sys.argv:
+ board=move(read('board.step'),37,50,0,(0,0,1),-90)
+ print('board',bounds(board),flush=True)
+ w=STEPControl_Writer()
+ for item in [board]+[s for s,n in zip(objects,parts) if n!='swelling']:w.Transfer(item,STEPControl_AsIs)
+ w.Write('GNSSWong-Pro-74.step')
+ print('reopen',bounds(read('GNSSWong-Pro-74.step')))
+
+

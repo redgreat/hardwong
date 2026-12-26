@@ -1,0 +1,14 @@
+pair bond tailLTEKeepout 0.64326
+pair tray tailFpcLatch 3.70711
+pair tray tailFpcEnvelope 12.42637
+pair tray tailLTE 0.92969
+pair tray tailLTEKeepout 57.14274
+pair tailUsbPcb tailLTE 0.68863
+pair tailUsbPcb tailLTEKeepout 2.80128
+pair tailUsbHousing tailLTE 3.18699
+pair tailUsbHousing tailLTEKeepout 3.35477
+pair tailLTE tailLTEKeepout 92.62181
+pair tailLTEKeepout bezel 10.19258
+pair zoom0 zoomSwitchStudy0 2.33294
+pair zoom1 zoomSwitchStudy1 2.33294
+finished

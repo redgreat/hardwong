@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 665" width="790" height="665">
+<rect width="790" height="665" fill="#edf2f3"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#183843">
+<text x="45" y="40" font-size="21" font-weight="bold">GNSSWong Pro　/　工作板正视投影</text>
+<g transform="translate(45 88) scale(5)">
+<rect width="74" height="100" rx="2" fill="#185a54"/>
+<rect x="58.5" y="-10" width="7" height="11" fill="#b79049"/>
+<rect x="7" y=".59" width="60" height="49.5" fill="#c9dfc6"/>
+<rect x="63" y="29" width="11" height="52" fill="#ffc35c"/>
+<rect x="63" y="29" width="4" height="21.09" fill="#d24336"/>
+<rect x="27.5" y="50.09" width="19" height="10.4" fill="#e6af69"/>
+<rect x="24.75" y="58.655" width="24.5" height="6.05" fill="#e8eef1"/>
+<path stroke="#3c93a9" stroke-width=".25" stroke-dasharray="1 1" d="M37 0V100"/>
+<g fill="#f1f3ed"><circle cx="37" cy="92.95" r="4"/><rect x="10" y="96" width="6" height="3"/><rect x="58" y="96" width="6" height="3"/></g>
+</g>
+<g font-size="16"><text x="188" y="203">横屏居中</text><text x="221" y="402">J8</text><text x="200" y="619">机尾</text>
+<text x="438" y="118">板宽 74 mm，屏体宽 60 mm</text><text x="438" y="147">左右各留 7 mm，顶部靠 SMA</text>
+<path d="M370 260H426" stroke="#d24336"/><text x="438" y="265" fill="#b23126" font-weight="bold">重叠 4 × 21.09 mm</text>
+<path d="M389 365H426" stroke="#b78320"/><text x="438" y="370">侧置 ANT2 现有禁布区</text>
+<text x="438" y="400">原厂排线沿中轴直插 J8</text>
+<text x="438" y="552">摇杆和两颗功能键直接焊接</text>
+<text x="438" y="585">机尾天线尚未接入工作板</text>
+</g></g></svg>

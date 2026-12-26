@@ -1,0 +1,69 @@
+<!doctype html><meta charset=utf-8><title>GNSSWong Pro · 58 mm</title>
+<style>body{margin:0;background:radial-gradient(ellipse at 48% 38%,#fff,#d8dfe0);font:14px system-ui;color:#20343c}canvas{display:block}nav{position:absolute;bottom:18px;width:100%;text-align:center}button{border:none;border-radius:20px;padding:9px 17px;margin:3px;cursor:pointer;background:#fff;color:#234}button:hover{background:#fdb04a}header{position:absolute;left:26px;top:20px;font-weight:600;letter-spacing:1px}small{color:#60737a}</style>
+<header>GNSSWong Pro　<small>58 mm　/　横屏试装</small></header>
+<nav></nav><script src=three.min.js></script><script>
+const T=THREE,S=new T.Scene(),R=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true}),C=new T.OrthographicCamera(-70,70,70,-70,.1,900)
+R.setPixelRatio(Math.min(devicePixelRatio,2));document.body.append(R.domElement);C.position.z=400
+S.add(new T.HemisphereLight(0xf8ffff,0xb8c0cf,1.65))
+for(let [x,y,z,i] of [[-80,150,90,2.05],[90,45,-50,2.5],[45,-30,80,.48]]){let l=new T.DirectionalLight(0xfffafa,i);l.position.set(x,y,z);S.add(l)}
+let root=new T.Group();S.add(root)
+let [shell,board,screen,keys,rear]=Array.from({length:5},()=>{let a=new T.Group;root.add(a);return a})
+let G=shell,ink=0x142128,slate=0x34464d,black=0x101619,orange=0xe97919,white=0xe5eeea,metal=0x99a6a6,gold=0xc49747
+function obj(geo,col,x,y,z){let m=new T.Mesh(geo,new T.MeshStandardMaterial({color:col,roughness:.62,metalness:col===metal||col===gold?.36:.06}));G.add(m);m.position.set(x,y,z);return m}
+function box(x,y,z,w,h,d,r,c,b=.18){
+ b=Math.min(b,d*.45,r*.72);let a=w/2-b,t=h/2-b,k=r-b,s=new T.Shape()
+ s.moveTo(-a+k,-t);s.lineTo(a-k,-t);s.absarc(a-k,-t+k,k,-Math.PI/2,0);s.lineTo(a,t-k);s.absarc(a-k,t-k,k,0,Math.PI/2);s.lineTo(-a+k,t);s.absarc(-a+k,t-k,k,Math.PI/2,Math.PI);s.lineTo(-a,-t+k);s.absarc(-a+k,-t+k,k,Math.PI,1.5*Math.PI)
+ let g=new T.ExtrudeGeometry(s,{depth:d-2*b,bevelSize:b,bevelThickness:b,bevelSegments:5,curveSegments:12});g.center();return obj(g,c,x,y,z)}
+function disc(x,y,z,r,h,c){return box(x,y,z,2*r,2*r,h,r-.001,c,Math.min(.6,h*.4))}
+function label(x,y,z,w,h,txt,col='#eef4ee'){
+ let cv=document.createElement('canvas');cv.width=1024;cv.height=Math.round(1024*h/w);let q=cv.getContext('2d');q.fillStyle=col;q.textAlign='center';q.textBaseline='middle';q.font='bold '+cv.height*.82+'px Arial';if(typeof txt=='function')txt(q,cv);else q.fillText(txt,512,cv.height*.54,1010)
+ let tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace;let m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));m.position.set(x,y,z);G.add(m)}
+box(0,0,-7.4,66,114,16,10,black,2.8)
+box(0,0,1,65.1,113,.9,9.6,slate)
+box(0,0,7.25,66,114,11.9,10,ink,2.2)
+box(0,23.75,13.1,63,60,1.6,7.8,black,.68)
+box(0,30.25,14,53.8,36.5,.55,1.2,0x596256)
+for(let s of [-1,1]){
+ for(let j=0;j<7;j++)box(32.85*s,-12-j*5,-2,1,2.8,17,.48,0x202d31,.32)
+ for(let y of s<0?[18]:[21,6])box(s*33.25,y,2,2.7,11,6,1.3,s<0?orange:slate,.8)
+}
+box(-33,-1,-6,1.7,15,7,.8,black);label(0,-1,14.02,25,3.35,'GNSSWong Pro')
+for(let i=0;i<9;i++)box(0,-46+i%2*1.5,13.27,1,1,.25,.48,black).position.x=(i-4)*1.95
+G=board;box(0,2,-.8,58,100,1.6,2,0x10634d)
+for(let x of [-26,26])for(let y of [-45,49]){disc(x,y,.03,1.6,.1,gold);disc(x,y,.1,.88,.1,black)}
+for(let [y,r,h,c] of [[55,4,6,metal],[58,4.4,2,gold],[61.5,3.1,5,gold],[64.2,2.5,.4,black]]){let m=obj(new T.CylinderGeometry(r,r,h,36),c,17,y,-1)}
+for(let j=0;j<6;j++)obj(new T.CylinderGeometry(3.36,3.36,.32,40),gold,17,59.5+j*.77,-1)
+box(-12,32,1.1,22,17,2.2,1,metal);box(11,28,.8,20,20,1.6,.5,black);box(16,-11,1.2,20,23.6,2.4,.5,metal)
+for(let i=0;i<3;i++)for(let j=0;j<9;j++)box(-23+i*3,-20+4*j,.55,1.6,2.6,1,.15,j%3?gold:ink)
+label(-12,32,2.25,15,2.6,'ZED-X20P','#283239');label(11,28,1.65,16,2.6,'STM32U5A9');label(16,-11,2.5,14,2.8,'EG915U','#283239')
+box(0,-10.09,.95,23.2,5.25,1.9,.3,black)
+box(0,-26,.925,7.45,7.5,1.85,.35,metal);disc(0,-26,1.9,2,.3,black)
+for(let x of [-20,20])box(x,-26,.85,5,4,1.7,.4,metal)
+G=screen
+box(0,26.25,7.315,60,49.5,5.6,1.4,black)
+box(0,30.25,14.35,51.94,34.62,.15,.45,0xbac88b)
+box(0,-4.9,1.385,19,8,.3,.12,0xdc8726)
+for(let j=0;j<18;j++)box(j-8.5,-7.4,1.23,.6,3,.025,.01,gold)
+let pts=[];for(let i=0;i<=32;i++){let a=i*Math.PI/32;pts.push(i<=16?[-.9+1.2*Math.sin(a),1.385+1.2*(1-Math.cos(a))]:[1.5-1.2*Math.sin(a),4.515-1.2*(1+Math.cos(a))])}
+for(let i=1;i<pts.length;i++){let [a,b]=pts[i-1],[c,d]=pts[i];box(0,(a+c)/2,(b+d)/2,19,Math.hypot(c-a,d-b)+.01,.15,.05,orange).rotation.x=Math.atan2(d-b,c-a)}
+label(0,30.25,14.46,51.94,34.62,(q,cv)=>{
+q.scale(1024/240,cv.height/160);q.fillStyle='#bfcd91';q.fillRect(0,0,240,160);q.strokeStyle='#939f70';q.lineWidth=1
+for(let i=-7;i<11;i++){q.beginPath();q.moveTo(i*27,20);q.bezierCurveTo(120+i*15,50,10+i*22,110,i*34,152);q.stroke()}
+q.strokeStyle='#162c23';q.lineWidth=3;q.setLineDash([6,4]);q.beginPath();q.moveTo(48,150);q.lineTo(69,118);q.lineTo(122,95);q.lineTo(136,61);q.lineTo(182,51);q.lineTo(199,18);q.stroke();q.setLineDash([])
+q.fillStyle='#172b23';q.beginPath();q.moveTo(133,73);q.lineTo(128,105);q.lineTo(120,97);q.lineTo(106,97);q.fill()
+q.fillRect(0,0,240,22);q.fillStyle='#c8d798';q.font='bold 13px Arial';q.fillText('3D FIX',31,12);q.fillText('09:41',120,12);q.fillText('86%',215,12)
+q.fillStyle='#c5d39a';q.fillRect(0,129,240,31);q.fillStyle='#172b23';q.fillRect(0,128,240,1);q.font='bold 17px Arial';q.fillText('3.28 km',55,145);q.fillText('1286 m',183,145)})
+G=keys
+for(let x of [-20,20]){box(x,-26,13.4,18,14.5,1.3,5,black);box(x,-26,14.7,16.3,12.8,2.65,4.5,slate,1)
+ if(x<0)for(let i=-1;i<2;i++)box(x,-26+i*1.9,16.08,6.3,.68,.12,.3,white)
+ else label(x,-26,16.1,7,7,'↩')}
+disc(0,-26,13.65,10.8,1.2,black);disc(0,-26,14.7,9.8,1.8,slate)
+for(let i=0;i<4;i++){let a=i*Math.PI/2;label(-7.4*Math.sin(a),-26+7.4*Math.cos(a),15.7,3,3,'▲');G.children.at(-1).rotation.z=a}
+disc(0,-26,16,5.7,1.9,orange);disc(0,-26,16.96,3.95,.12,0xd86510)
+G=rear;box(0,35,-11,59,28,.2,.8,gold);box(0,-14,-8.3,55,65,9.5,2,metal)
+let a=-.52,b=-.25,zoom=1,mode=''
+function draw(){let h=149/zoom,w=h*innerWidth/innerHeight;Object.assign(C,{left:-w/2,right:w/2,top:h/2,bottom:-h/2});C.updateProjectionMatrix();root.rotation.set(b,a,0,'YXZ');root.position.y=-3;R.render(S,C)}
+function show(n){mode=n;a=n=='背面'?Math.PI:n=='立体'?-.53:n=='分解'?-.93:n=='直插'?-.75:0;b=n=='立体'||n=='分解'?-.27:0;zoom=n=='分解'?.85:1;shell.visible=keys.visible=['立体','正面'].includes(n);screen.visible=n!='主板'&&n!='背面';for(let m of screen.children.slice(1,3)){m.userData.orig??=m.position.z;m.position.z=m.userData.orig-(shell.visible?0:4.12)}screen.position.z=n=='分解'?30:0;rear.position.z=n=='分解'?-19:0;draw()}
+for(let n of ['立体','正面','分解','直插','主板','背面']){let el=document.createElement('button');el.textContent=n;el.onclick=()=>show(n);document.querySelector('nav').append(el)}
+onresize=()=>{R.setSize(innerWidth,innerHeight);draw()};onresize();show(decodeURIComponent(location.hash.slice(1))||'立体');onpointermove=e=>{if(e.buttons){a+=e.movementX*.01;b+=e.movementY*.01;draw()}};onwheel=e=>{zoom=Math.min(4,Math.max(.55,zoom-e.deltaY*.001));draw()}
+</script>

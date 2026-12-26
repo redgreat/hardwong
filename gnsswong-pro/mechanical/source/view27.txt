@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GNSSWong Pro · 装配评审</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#163548;font:14px "Microsoft YaHei",sans-serif}header,footer{position:absolute;width:100%;padding:22px 4%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{top:0}b{font-size:21px}small{color:#356574}canvas{width:100%;height:100dvh;display:block;cursor:grab;touch-action:none}footer{bottom:0;justify-content:center}button,label{background:white;border:1px solid #d0dee3;padding:8px 12px;color:inherit;border-radius:7px;cursor:pointer}input{vertical-align:middle;accent-color:#007b72}button:hover{background:#dcf4ef}#layers{position:absolute;left:4%;top:16%;display:grid;gap:5px}#layers label{background:#ffffffd9}#err{position:absolute;top:45%;left:35%}@media(max-width:770px){#layers{display:flex;flex-wrap:wrap;top:13%}label,button{padding:4px}header,footer{padding:10px}small{font-size:10px}}</style>
+<canvas id="c"></canvas><header><b>GNSSWong Pro　<small>装配评审 / R0.4</small></b><small>壳体 154 × 82 × 36 mm　·　含突出件 158.14 × 82 × 43.7 mm</small></header>
+<div id="layers"></div><div id="err"></div><footer><button id="home">立体</button><button id="front">正面</button><button id="back">背面</button><button id="side">剖面方向</button><label>分解 <input type="range" id="spread" value="36" min="0" max="100"></label><small>拖动旋转　滚轮缩放　/　未建线束与密封细节</small></footer>
+<script>
+const raw=Uint8Array.from(atob("GLBDATA"),ch=>ch.charCodeAt(0)),len=new DataView(raw.buffer).getUint32(12,true),d=JSON.parse(new TextDecoder().decode(raw.subarray(20,20+len))),off=28+len;
+const c=document.querySelector('canvas'),g=c.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true});
+if(!g){document.querySelector('#err').textContent='请在支持 WebGL 2 的浏览器中打开';throw Error('WebGL2')}
+const p=g.createProgram();function shader(type,src){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(p,s)}
+shader(g.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 pos;uniform vec4 view;uniform float lift;out vec3 xyz;
+void main(){vec3 v=pos*1000.;v.y+=lift;float a=view.x,b=view.y;float x=cos(a)*v.x+sin(a)*v.z,z=-sin(a)*v.x+cos(a)*v.z;xyz=vec3(x,cos(b)*v.y-sin(b)*z,sin(b)*v.y+cos(b)*z);gl_Position=vec4(x*view.z,xyz.y*view.w,-xyz.z*.004,1.);}`);
+shader(g.FRAGMENT_SHADER,`#version 300 es
+precision highp float;in vec3 xyz;uniform vec4 color;out vec4 outColor;
+void main(){vec3 n=normalize(cross(dFdx(xyz),dFdy(xyz)));float f=.63+.33*dot(n,normalize(vec3(-.4,.7,.9)))+.16*abs(n.z);outColor=vec4(color.rgb*f+vec3(.035),color.a);}`);
+g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));g.useProgram(p);g.enable(g.DEPTH_TEST);g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);
+let list=[],enabled=[],a=-.38,b=.72,zoom=1;
+const $=id=>document.getElementById(id),U=k=>g.getUniformLocation(p,k);
+function buffer(i,target){let v=d.bufferViews[d.accessors[i].bufferView];g.bindBuffer(target,g.createBuffer());g.bufferData(target,raw.subarray(off+v.byteOffset,off+v.byteOffset+v.byteLength),g.STATIC_DRAW)}
+for(let [i,name] of ['后壳与键柱','八层主板','955565 电池','COG 屏幕','Taoglas 天线','APEM 自锁键','前盖'].entries()){
+ let el=document.createElement('label');el.innerHTML='<input checked type=checkbox> '+name;$('layers').append(el);enabled[i]=true;el.firstChild.onchange=e=>{enabled[i]=e.target.checked;draw()};
+ for(let idx of d.nodes[i].children){let o=d.meshes[d.nodes[idx].mesh].primitives[0],vao=g.createVertexArray();g.bindVertexArray(vao);buffer(o.attributes.POSITION,g.ARRAY_BUFFER);g.vertexAttribPointer(0,3,g.FLOAT,false,0,0);g.enableVertexAttribArray(0);buffer(o.indices,g.ELEMENT_ARRAY_BUFFER);let col=d.materials[o.material].pbrMetallicRoughness.baseColorFactor.map((v,j)=>j===3?v:Math.pow(v,1/2.2));list.push({i,vao,col,count:d.accessors[o.indices].count})}}
+list.sort((x,y)=>y.col[3]-x.col[3]);const V=U('view'),L=U('lift'),C=U('color');
+function draw(){let t=+$('spread').value/100;let w=c.width,h=c.height,k=zoom*Math.min(1.35*w/195,1.48*h/(121+77*t));g.viewport(0,0,w,h);g.depthMask(true);g.clearColor(.933,.953,.96,1);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);g.uniform4f(V,a,b,k/w,k/h);for(let q of list){if(!enabled[q.i])continue;g.depthMask(q.col[3]>.98);g.bindVertexArray(q.vao);g.uniform1f(L,([0,22,44,68,49,52,90][q.i]-45)*t);g.uniform4fv(C,q.col);g.drawElements(g.TRIANGLES,q.count,g.UNSIGNED_INT,0)}}
+onresize=()=>{c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;draw()};onresize();$('spread').oninput=draw;
+for(let [k,x,y,t] of [['home',-.38,.72,36],['front',0,Math.PI/2,0],['back',0,-Math.PI/2,0],['side',0,0,0]])$(k).onclick=()=>{a=x;b=y;zoom=1;$('spread').value=t;draw()};
+c.onpointerdown=e=>c.setPointerCapture(e.pointerId);c.onpointermove=e=>{if(c.hasPointerCapture(e.pointerId)){a+=e.movementX*.01;b+=e.movementY*.01;draw()}};c.onwheel=e=>{e.preventDefault();zoom=Math.max(.6,Math.min(5,zoom*Math.exp(-e.deltaY*.001)));draw()};
+</script></html>

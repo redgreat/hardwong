@@ -9,8 +9,8 @@ TOOLS = r"D:\wangcw\Documents\github\hardwong\gnsswong-pro\tools"
 BOARD = r"D:\wangcw\Documents\github\hardwong\gnsswong-pro\kicad\test_route.kicad_pcb"
 LIVE  = r"C:\Users\wangcw\AppData\Local\Temp\exactcopper_live.json"
 ALL6 = ["F.Cu","In1.Cu","In2.Cu","In3.Cu","In4.Cu","B.Cu"]
-NEVER_EVICT = {"GNSS_ANT","LTE_RF","GNSS_INT_ANT","/GNSS_BIAS","/GNSS_RF_IN","/GNSS_ANT","/LTE_RF","/GNSS_INT_ANT","ANT1","ANT2"}
-HIGHCOST = {"/PWR_I2C_SDA","/PWR_I2C_SCL","/SENS_I2C_SDA","/SENS_I2C_SCL"}
+NEVER_EVICT = {"GNSS_ANT","LTE_RF","GNSS_INT_ANT","/GNSS_BIAS","/GNSS_RF_IN","/GNSS_ANT","/LTE_RF","/GNSS_INT_ANT","ANT1","ANT2","+3V3","GND","/SYS_RAW","/BAT_PACK","/LTE_3V8","/USB_5V"}
+HIGHCOST = {"/PWR_I2C_SDA","/PWR_I2C_SCL","/SENS_I2C_SDA","/SENS_I2C_SCL","/CHG_BATP","/CHG_ILIM","/CHG_PROG","/CHG_SDRV","/CHG_BTST2"}
 
 def log(m): print("[%s] %s" % (time.strftime("%H:%M:%S"),m), flush=True)
 def mm(v): return pcbnew.ToMM(v)

@@ -18,22 +18,11 @@
 - FORESEE 订货页：https://www.lcsc.com/product-detail/C2841376.html
 - 原理图注意：VCC/VCCQ 各自去耦、DAT0～DAT3/CMD/CLK 串联电阻预留、RST_n 上拉到 VCCQ
 
-## 六键（上 / 下 / 确认 / 返回 / 电源 / 记录）
+## 六键与独立自锁开关
 
-整机仍用**一体硅胶键垫**密封；板上用 6 颗 IP67 轻触开关顶住键柱。
+SW1～6 依次为上、下、确认、返回、软件电源、记录。采购 [C&K KMS221G LFS](https://www.littelfuse.com/assetdocs/littelfuse-c-k-tactile-kms-series-datasheet?assetguid=e4669181-bbf2-4513-a0e8-e0ceb1657663) 六颗，无定位柱侧按版 Y28B22110FP，4.2 × 2.8 mm，高 1.42 mm。四个焊盘按上下两组触点接线。使用一体式硅胶键垫密封，限位由外壳承担。沿 +Y 朝外，采用直推杆，SH 接地。
 
-| 项 | 内容 |
-|---|---|
-| 首选 | **XKB TS-FS66T-C-C** × 6 |
-| LCSC | **C406165** |
-| 封装 | SMD-4P，6×6 mm，高度 **5.0 mm**，力 2.6 N，IP67，**−30～+85 °C** |
-| 备选高度 | TS-FS66T-C-A（C380999，4.3 mm，库存更多）；若硅胶键程偏长可选 C-F（C381001，6.5 mm） |
-| 电路 | 各键独立 GPIO 到地，10k 上拉到 3V3；**电源键**另接唤醒 + 长按复位逻辑 |
-| 结构 | 开关焊盘位于前壳键区下方；硅胶键垫与壳密封，开关本身 IP67 作第二道防护 |
-
-订货页：https://www.lcsc.com/product-detail/C406165.html
-
-位号建议：`SW_UP` `SW_DOWN` `SW_OK` `SW_BACK` `SW_PWR` `SW_REC`（原理图 SW1～SW6）
+SW7 采用 [APEM IPR1SAD2](https://www.apem.com/en-us/panel-switches/pushbutton-switches/ip-latching/ipr1sad2) 一颗，安装在壳体，板上只焊两根引线。详见[紧凑接口和装配要求](compact-io.md)。
 
 ## `doc/` 已有、可直接落图的器件
 

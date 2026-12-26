@@ -1,0 +1,59 @@
+<!DOCTYPE html><meta charset="utf-8"><title>GNSSWong Pro | Rev B 74</title>
+<style>body{margin:0;background:radial-gradient(ellipse at 50% 42%,#fcfbf7,#d4dce1);color:#26373e;font:15px system-ui}canvas{display:block;touch-action:none}header,nav{position:absolute;left:3%;top:4%;letter-spacing:1px}header{font-weight:750}small{color:#627681}nav{top:auto;bottom:3%}button{border:0;border-radius:5px;padding:8px 15px;margin:2px;background:#fff;color:inherit;cursor:pointer}button:hover{background:#ffc480}</style>
+<header>GNSSWONG PRO　<small>太阳能外壳试装</small></header><nav></nav>
+<script src="../landscape/three.min.js"></script><script src="mesh.js"></script><script>
+const T=THREE,scene=new T.Scene(),C=new T.OrthographicCamera(-80,80,80,-80,.1,900),R=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});
+document.body.append(R.domElement);R.setPixelRatio(Math.min(devicePixelRatio,2));C.position.z=450
+let root=new T.Group();scene.add(root)
+function insert(mesh,g,n){root.add(mesh);mesh.userData={g,n,z:mesh.position.z}}
+for(let [n,g,c,b] of pieces){
+ let d=new Int16Array(Uint8Array.from(atob(b),x=>x.charCodeAt(0)).buffer),geo=new T.BufferGeometry()
+ geo.setAttribute('position',new T.BufferAttribute(Float32Array.from(d,x=>x/100),3));geo.computeVertexNormals()
+ let mat=new T.MeshStandardMaterial({color:'#'+c,side:T.DoubleSide,roughness:g=='lens'?.21:.59,metalness:['nut','pcb'].includes(n)?.28:.08})
+ insert(new T.Mesh(geo,mat),g,n)
+}
+scene.add(new T.HemisphereLight(0xe4f1ff,0xb7a48f,1.55))
+for(let [x,y,z,inten,col] of [[-60,120,100,2,0xfff8e5],[100,35,40,.85,0xd5edff],[-100,70,-110,1.7,0xfffcf2]]){let l=new T.DirectionalLight(col,inten);l.position.set(x,y,z);scene.add(l)}
+function decal(x,y,z,w,h,paint,g){
+ let cv=document.createElement('canvas');cv.width=w*20;cv.height=h*20;let p=cv.getContext('2d');p.scale(20,20);paint(p)
+ let tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace
+ let m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));m.position.set(x,y,z);insert(m,g,'art')
+}
+function screen(p){
+ p.fillStyle='#c7d89f';p.fillRect(0,0,52,35);p.strokeStyle='#93a879';p.lineWidth=.14
+ for(let j=0;j<13;j++){p.beginPath();p.ellipse(13,23,3+j*1.9,1+j*1.34,.72,0,7);p.stroke()}
+ p.fillStyle='#253630';p.fillRect(0,0,52,5.8);p.fillStyle='#e1ecb9';p.font='bold 3px monospace';p.fillText('09:42   GNSS     92%',2,4)
+ p.fillStyle='#23352e';p.beginPath();p.moveTo(4,33);for(let xy of [[8,27],[14,26],[10,21],[23,19],[21,15],[29,12],[32,5]])p.lineTo(...xy);p.strokeStyle='#24332c';p.lineWidth=.75;p.stroke()
+ p.beginPath();for(let a of [[22,14],[25.8,22],[22,20.5],[18.2,22]])p.lineTo(...a);p.fill()
+ p.fillStyle='#dce7ad';p.fillRect(34,5.8,18,30);p.fillStyle='#22322c';p.fillRect(34,5.8,.32,30);p.font='bold 2.4px monospace';p.fillText('ALT  m',36,10);p.fillText('DIST km',36,24);p.font='bold 4.9px monospace';p.fillText('1286',36,16);p.fillText('8.46',36,30);p.fillRect(34,19,.1+18,.25)
+}
+decal(0,24.66,14.29,52,35,screen,'graphic');decal(0,24.66,11.86,52,35,screen,'panel')
+
+decal(0,-6.7,14.44,48,6,p=>{p.textAlign='center';p.fillStyle='#e5edef';p.font='bold 3.8px Arial';p.fillText('GNSSWONG',19,4.3);p.fillStyle='#ff9140';p.font='bold 3.3px Arial';p.fillText('PRO',36.5,4.2)},'graphic')
+decal(-24,-47.77,15.65,12,8,p=>{p.fillStyle='#f4f9fa';for(let i=0;i<3;i++)p.fillRect(3.1,1.75+i*1.9,5.8,.62)},'nav')
+decal(24,-47.77,15.65,12,8,p=>{p.strokeStyle='#f4f9fa';p.lineWidth=.65;p.beginPath();p.moveTo(4.9,1.3);p.lineTo(3,3.2);p.lineTo(4.9,5.1);p.moveTo(3,3.2);p.lineTo(7.2,3.2);p.bezierCurveTo(9.5,3.2,9.5,6.5,7.2,6.5);p.lineTo(5,6.5);p.stroke()},'nav')
+decal(0,-42.95,15.24,18,18,p=>{p.translate(9,9);p.fillStyle='#d2dadd';for(let i=0;i<4;i++){p.beginPath();p.moveTo(0,-8.25);p.lineTo(1.2,-6.65);p.lineTo(-1.2,-6.65);p.fill();p.rotate(Math.PI/2)}},'nav')
+decal(0,-42.95,16.4,7,7,p=>{p.fillStyle='#301b10';p.font='bold 2.5px Arial';p.textAlign='center';p.fillText('OK',3.5,4.4)},'nav')
+decal(0,-30,14.47,30,3,p=>{p.fillStyle='#b9c7c8';p.font='bold 1.7px monospace';p.textAlign='center';p.fillText('M U L T I   B A N D',15,2)},'graphic')
+for(let [y,z,str] of [[35.5,-14.85,'GNSS   /   TABIT'],[-17,-14.85,'955565   /   Li-Po'],[-57.7,-10.1,'LTE   /   TE 2367286-2']]){
+decal(0,y,z,45,4,p=>{p.translate(45,0);p.scale(-1,1);p.textAlign='center';p.fillStyle='#19282b';p.font='bold 2.55px Arial';p.fillText(str,22.5,3)},'rearlabel')
+root.children.at(-1).material.side=T.DoubleSide
+}
+let mode,rx,ry,zoom
+function draw(){let h=(mode=='explode'?240:161)/zoom,w=h*innerWidth/innerHeight;Object.assign(C,{left:-w/2,right:w/2,bottom:-h/2,top:h/2});C.updateProjectionMatrix();root.rotation.set(rx,ry,0,'YXZ');R.render(scene,C)}
+function show(m){mode=m;rx=m=='bottom'?-1.22:(m=='tail'||m=='module')?-1.02:m=='hero'?-.27:m=='explode'?-.28:0;ry=m=='hero'?.53:m=='explode'?1.04:(m=='rear'||m=='back')?Math.PI:m=='tail'?.20:0;zoom=1
+for(let a of root.children){let {g,n,z}=a.userData
+a.visible=(g!='rearlabel'||m=='rear')&&g!='allowance'&&(g!='rftrial'||m=='tail')&&!((m=='rear'||m=='tail'||m=='module')&&(['tray','bond','pad','antpad'].includes(n)||(m=='rear'&&n=='art'&&g!='rearlabel')))&&!(m=='open'&&['bezel','graphic','lens','seal','nav'].includes(g)||m=='open'&&n=='bezel')&&!(m=='pcb'&&!['mock','pcb'].includes(g))
+a.position.z=z+(m=='explode'?({tray:-61,pad:-38,cell:-38,tabit:-38,antpad:-38,bezel:47,lens:62,lensadhesive:62,lcdfoam:23,display:23,view:23}[n]??(g=='nav'?47:g=='graphic'?62:g=='panel'?23:0)):0)
+}draw()}
+for(let [m,s] of Object.entries({hero:'整机',front:'正面',open:'开盖',rear:'背仓',back:'背面太阳能',bottom:'底部 USB-C',module:'尾插装配',tail:'TE 冲突查看',pcb:'主板（隐藏 ANT2）',explode:'分解'})){let el=document.createElement('button');el.textContent=s;el.onclick=()=>show(m);document.querySelector('nav').append(el)}
+R.domElement.onpointermove=e=>{if(e.buttons){ry+=e.movementX*.01;rx+=e.movementY*.01;draw()}};onwheel=e=>{zoom=Math.max(.4,Math.min(6,zoom*Math.exp(-e.deltaY*.001)));draw()};onresize=()=>{R.setSize(innerWidth,innerHeight);draw()};let q=location.hash.slice(1);if(q)document.querySelector('nav').hidden=true;onresize();show(q||'hero')
+</script>
+
+
+
+
+
+
+
+

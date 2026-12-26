@@ -1,0 +1,1 @@
+从此目录运行。用 KiCad CLI pcb export step --no-dnp --user-origin 0x0mm -o final27.step ../../kicad/test_route.kicad_pcb 导出后，建 out 目录，用 OCP 运行 python step28.py out 和 python plug.py。再用 numpy、trimesh、matplotlib 运行 python asm28.py out 和 python fit28.py out。三个 .p 是当前版预览网格缓存，仅加载可信仓库副本。PCB 更新后须重新生成网格。交互页使用上层 assembly.html 内嵌 GLB，需随模型同步替换。plug.step 来源见上层 README 的 I-PEX 原厂包。

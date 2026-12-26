@@ -1,0 +1,4 @@
+print\01-housing.3mf 2 [193.6 131.   21.8]
+print\02-soft.3mf 4 [42.99 47.    5.05]
+print\03-navigation.3mf 8 [117.4   69.59   7.9 ]
+print\04-window-template.3mf 1 [74.  58.   1.2]

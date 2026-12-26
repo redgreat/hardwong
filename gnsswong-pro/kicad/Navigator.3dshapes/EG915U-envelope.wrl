@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Approximate mechanical envelope only, dimensions in mm
+Transform { scale 0.393700787 0.393700787 0.393700787 children [
+Transform { translation 0 0 0.325 children [Shape { appearance Appearance { material Material { diffuseColor .06 .24 .21 } } geometry Box { size 19.9 23.6 0.65 } }] }
+Transform { translation 0 0 1.525 children [Shape { appearance Appearance { material Material { diffuseColor .73 .75 .78 } } geometry Box { size 19.25 22.95 1.75 } }] }
+Transform { translation -8.8 10.6 2.395 children [Shape { appearance Appearance { material Material { diffuseColor .09 .10 .12 } } geometry Box { size 0.65 0.65 0.01 } }] }
+] }
